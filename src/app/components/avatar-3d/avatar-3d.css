@@ -1,0 +1,31 @@
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.avatar-3d-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+  overflow: visible;
+}
+
+.webgl-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: auto;
+  filter: drop-shadow(0 18px 36px rgba(255, 138, 91, 0.22));
+  transition: filter 0.3s ease;
+}
+
+.avatar-3d-container:hover .webgl-canvas {
+  filter: drop-shadow(0 24px 48px rgba(255, 138, 91, 0.35));
+}

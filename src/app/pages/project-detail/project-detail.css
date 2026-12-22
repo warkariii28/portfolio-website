@@ -108,38 +108,65 @@
 }
 
 .detail-list.ordered {
+  list-style: none;        /* Removes browser numbering */
+  margin: 16px 0 0;
+  padding: 0;
   counter-reset: detail-step;
 }
 
 .detail-list.ordered li {
+  position: relative;
   counter-increment: detail-step;
-  padding-left: 34px;
+  padding-left: 40px;
+  margin-bottom: 14px;
 }
 
 .detail-list.ordered li::before {
-  align-items: center;
-  background: var(--accent);
-  color: #ffffff;
   content: counter(detail-step);
-  display: inline-flex;
+
+  position: absolute;
+  left: 0;
+  top: 0.2em;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 22px;
+  height: 22px;
+
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  font-weight: 800;
-  height: 22px;
-  justify-content: center;
-  top: 0.2em;
-  width: 22px;
+  font-weight: 700;
 }
 
-.detail-list li::before {
-  background: var(--accent);
-  border-radius: 50%;
-  content: '';
-  height: 7px;
-  left: 0;
+/* Normal unordered lists */
+.detail-list:not(.ordered) {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.detail-list:not(.ordered) li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+
+.detail-list:not(.ordered) li::before {
+  content: "";
   position: absolute;
+  left: 0;
   top: 0.72em;
+
   width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 .detail-actions {

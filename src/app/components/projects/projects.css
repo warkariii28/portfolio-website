@@ -158,3 +158,19 @@
     margin-bottom:25px;
     font-weight:700;
 }
+
+
+.btn-internal-notice {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px dashed var(--border);
+    cursor: default;
+    user-select: none;
+}

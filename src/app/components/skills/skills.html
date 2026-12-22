@@ -17,17 +17,33 @@
 
       <div class="col-md-6 col-lg-4">
 
-        <div class="card-dark p-4 h-100">
+        <div class="card-dark skill-card p-4 h-100">
 
-          <h5 class="mb-3">
-            {{ skill.category }}
-          </h5>
-
-          @for(item of skill.items; track item){
-            <span class="tech-badge">
-              {{ item }}
+          <div class="skill-category-header">
+            <span class="skill-category-icon">
+              <i [class]="skill.icon"></i>
             </span>
-          }
+            <div class="skill-category-meta">
+              <h5 class="skill-category-title">
+                {{ skill.category }}
+              </h5>
+              <span class="skill-count">{{ skill.items.length }} skills</span>
+            </div>
+          </div>
+
+          <div class="skill-badges-wrapper">
+            @for(item of skill.items; track item.name){
+              <span class="tech-pill" [class.core-pill]="item.isCore">
+                @if(item.icon){
+                  <i [class]="item.icon + ' tech-pill-icon'"></i>
+                }
+                <span class="tech-pill-name">{{ item.name }}</span>
+                @if(item.isCore){
+                  <span class="core-dot" title="Core Specialty"></span>
+                }
+              </span>
+            }
+          </div>
 
         </div>
 

@@ -6,87 +6,140 @@
 
 export const HERO = {
   name: 'Atharv Warkari',
-  title: 'Angular/.NET Full-Stack Developer',
-  subtitle: 'Angular · ASP.NET Core · Flask · AI/ML',
+
+  title: 'Full-Stack .NET Developer',
+
+  subtitle:
+    'Angular • ASP.NET Core • C# • Entity Framework Core • SQL',
+
   tagline:
-    'I build responsive web applications, secure APIs, and AI-powered systems backed by practical internship and research experience.',
+    'I design and build secure, scalable web applications—from responsive Angular interfaces to enterprise ASP.NET Core backends, combining modern software architecture with practical industry experience.',
+
+  currently:
+    'Software Engineer Intern @ Aryaman Technologies',
+
   cvPath: 'cv/Atharv_CV.pdf',
+
   email: 'atharv.warkari7@gmail.com',
+
   phone: '+91 9764926737',
+
   location: 'Pune, Maharashtra, India',
+
   github: 'https://github.com/warkariii28',
-  linkedin: 'https://linkedin.com/in/atharv-warkari-a489171a5',
+
+  linkedin: 'https://linkedin.com/in/atharv-warkari-a489171a5'
 };
 
 // ============================================================
 
 export const ABOUT = {
-  bio: `Computer Engineering graduate with hands-on experience in Angular frontend development, 
-Flask/Python backends, and SQL databases. Published a research paper on a Deepfake Detection 
-System using CNN + Vision Transformer (ViT) at ICLI 2025 (Atlantis Press, Springer Nature). 
-Currently working as a Software Development Intern, building production-grade Angular components 
-and REST API integrations. Expanding into C# and ASP.NET Core backend development.`,
+  bio: `Computer Engineering graduate and Software Engineer specializing in Angular frontend development and enterprise ASP.NET Core backend systems. Hands-on experience architecting scalable full-stack applications with C#, EF Core, and relational databases. Lead author of a peer-reviewed research paper on Deepfake Detection using CNN + Vision Transformer (ViT) published at ICLI 2025 (Atlantis Press, Springer Nature). Currently working as a Software Engineer Intern at Aryaman Technologies, developing enterprise ERP/BMS modules across 93+ relational tables.`,
   focusAreas: [
     { label: 'Frontend', value: 'Angular UI' },
-    { label: 'Backend', value: '.NET APIs' },
-    { label: 'Research', value: 'AI/ML Systems' },
+    { label: 'Backend', value: '.NET Core & C#' },
+    { label: 'Architecture', value: 'Clean & Layered' },
   ],
   highlights: [
+    'Digital Media & OSINT Intern — Headquarters Southern Command, Indian Army',
     'Published researcher — ICLI 2025 (Springer Nature)',
-    '.NET Developer Intern — Aryaman Technologies',
+    'Software Engineer Intern — Aryaman Technologies',
     'BE Computer Engineering — First Class with Distinction (CGPA 8.04)',
-    'SSB Conference Round qualifier × 3 (2024–2026)',
+    'SSB Conference Round qualifier × 4 (2024–2026)',
     'NCC B & C Certificate | A Grade',
   ],
 };
 
 // ============================================================
 
+export interface SkillItem {
+  name: string;
+  icon?: string;
+  isCore?: boolean;
+}
+
 export interface Skill {
   category: string;
-  icon: string; // Font Awesome class or Devicon class
-  items: string[];
+  icon: string;
+  badgeCount?: string;
+  items: SkillItem[];
 }
 
 export const SKILLS: Skill[] = [
   {
+    category: 'Languages',
+    icon: 'fa-solid fa-code',
+    items: [
+      { name: 'C#', icon: 'devicon-csharp-plain', isCore: true },
+      { name: 'SQL', icon: 'fa-solid fa-database', isCore: true },
+      { name: 'TypeScript', icon: 'devicon-typescript-plain', isCore: true },
+      { name: 'Python', icon: 'devicon-python-plain' },
+      { name: 'C++', icon: 'devicon-cplusplus-plain' },
+    ],
+  },
+  {
     category: 'Frontend',
     icon: 'fa-solid fa-layer-group',
-    items: ['Angular', 'HTML5', 'CSS3', 'Bootstrap 5'],
+    items: [
+      { name: 'Angular', icon: 'devicon-angularjs-plain', isCore: true },
+      { name: 'TypeScript', icon: 'devicon-typescript-plain' },
+      { name: 'HTML5', icon: 'devicon-html5-plain' },
+      { name: 'CSS3', icon: 'devicon-css3-plain' },
+      { name: 'Bootstrap 5', icon: 'devicon-bootstrap-plain' },
+      { name: 'Angular SSR', icon: 'fa-solid fa-bolt', isCore: true },
+      { name: 'Angular Signals', icon: 'fa-solid fa-tower-broadcast', isCore: true },
+    ],
   },
   {
     category: 'Backend',
     icon: 'fa-solid fa-server',
-    items: ['Python', 'Flask', 'C#', 'ASP.NET Core Web API'],
+    items: [
+      { name: 'ASP.NET Core MVC', icon: 'devicon-dot-net-plain', isCore: true },
+      { name: 'ASP.NET Core Web API', icon: 'fa-solid fa-network-wired', isCore: true },
+      { name: 'C#', icon: 'devicon-csharp-plain' },
+      { name: 'Entity Framework Core', icon: 'fa-solid fa-diagram-project', isCore: true },
+      { name: 'LINQ', icon: 'fa-solid fa-filter' },
+      { name: 'Python', icon: 'devicon-python-plain' },
+      { name: 'Flask', icon: 'devicon-flask-original' },
+    ],
   },
   {
     category: 'Databases',
     icon: 'fa-solid fa-database',
-    items: ['PostgreSQL', 'MS SQL Server', 'SQLite', 'Firebase Firestore'],
-  },
-  {
-    category: 'Languages',
-    icon: 'fa-solid fa-code',
-    items: ['Python', 'C#', 'C++', 'TypeScript'],
-  },
-  {
-    category: 'Concepts',
-    icon: 'fa-solid fa-brain',
     items: [
-      'REST APIs',
-      'JWT Auth',
-      'Session Auth',
-      'bcrypt Hashing',
-      'ORM',
-      'CRUD',
-      'Grad-CAM',
-      'MediaPipe',
+      { name: 'MS SQL Server', icon: 'devicon-microsoftsqlserver-plain', isCore: true },
+      { name: 'MySQL', icon: 'devicon-mysql-plain' },
+      { name: 'PostgreSQL', icon: 'devicon-postgresql-plain' },
+      { name: 'Firebase Firestore', icon: 'devicon-firebase-plain' },
+      { name: 'SQLite', icon: 'devicon-sqlite-plain' },
     ],
   },
   {
-    category: 'Tools',
+    category: 'Architecture & Security',
+    icon: 'fa-solid fa-shield-halved',
+    items: [
+      { name: 'Repository Pattern', icon: 'fa-solid fa-cubes', isCore: true },
+      { name: 'Layered Architecture', icon: 'fa-solid fa-bars-staggered', isCore: true },
+      { name: 'Dependency Injection', icon: 'fa-solid fa-plug', isCore: true },
+      { name: 'RESTful APIs', icon: 'fa-solid fa-arrow-right-arrow-left' },
+      { name: 'ASP.NET Core Identity', icon: 'fa-solid fa-user-shield', isCore: true },
+      { name: 'JWT Auth', icon: 'fa-solid fa-key' },
+      { name: 'Session Auth', icon: 'fa-solid fa-clock-rotate-left' },
+      { name: 'bcrypt Hashing', icon: 'fa-solid fa-lock' },
+    ],
+  },
+  {
+    category: 'Tools & DevOps',
     icon: 'fa-solid fa-wrench',
-    items: ['Git', 'GitHub', 'Power BI', 'SQLAlchemy', 'Entity Framework Core'],
+    items: [
+      { name: 'Visual Studio', icon: 'devicon-visualstudio-plain', isCore: true },
+      { name: 'VS Code', icon: 'devicon-vscode-plain' },
+      { name: 'Git', icon: 'devicon-git-plain', isCore: true },
+      { name: 'GitHub', icon: 'devicon-github-original' },
+      { name: 'Postman', icon: 'fa-solid fa-paper-plane' },
+      { name: 'Swagger', icon: 'fa-solid fa-code-compare' },
+      { name: 'Power BI', icon: 'fa-solid fa-chart-column' },
+    ],
   },
 ];
 
@@ -114,7 +167,71 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    id: 1,
+  id: 1,
+  title: 'AryamanBMS — Enterprise Business Management System',
+  year: '2026',
+  description:
+    'Enterprise Business Management System developed during my .NET internship to streamline HR, payroll, attendance, leave, project, and employee management through a secure role-based web application.',
+  techStack: [
+    'ASP.NET Core MVC',
+    'C#',
+    'Entity Framework Core',
+    'ASP.NET Core Identity',
+    'MySQL',
+    'Bootstrap 5',
+    'jQuery',
+    'ClosedXML'
+  ],
+  githubUrl: '',
+  role:
+    'Backend .NET Developer Intern responsible for developing enterprise modules, business workflows, database integration, and secure role-based functionality.',
+  problem:
+    'Organizations require a centralized platform to manage employee lifecycle, attendance, payroll, leave requests, projects, and administrative operations instead of maintaining multiple disconnected systems.',
+  impact:
+    'Delivered practical experience in enterprise software development, layered architecture, authentication, authorization, database design, and scalable business workflows.',
+  context:
+    'AryamanBMS is a modular ERP/HRMS solution built using ASP.NET Core MVC following enterprise development practices and secure business workflows.',
+  workflow: [
+    'Users authenticate through ASP.NET Core Identity.',
+    'Role-based authorization grants access to permitted modules.',
+    'Employees, HR and administrators perform business operations through dedicated dashboards.',
+    'Business logic is processed through service and repository layers.',
+    'Entity Framework Core persists data in MySQL.',
+    'Reports, payroll and documents are generated from centralized records.'
+  ],
+  responsibilities: [
+    'Implemented enterprise ASP.NET Core MVC modules.',
+    'Developed HR, employee and attendance workflows.',
+    'Integrated Entity Framework Core with MySQL.',
+    'Implemented authentication and role-based authorization.',
+    'Worked with layered architecture using Repository and Service patterns.',
+    'Contributed to production-oriented business application development.'
+  ],
+  outcomes: [
+    'Experience building a real enterprise business application.',
+    'Applied secure authentication and authorization.',
+    'Worked with multiple interconnected business modules.',
+    'Strengthened backend architecture and database design skills.'
+  ],
+  highlights: [
+    'Employee Management',
+    'Attendance Management',
+    'Leave & Comp-Off Management',
+    'Payroll Processing',
+    'Project & Task Management',
+    'Meeting (MoM) Tracking',
+    'Document Management',
+    'Role-Based Authorization',
+    'ASP.NET Core Identity Authentication',
+    'Repository + Service Layer Architecture',
+    'Entity Framework Core + MySQL',
+    'Excel Import & Export'
+  ],
+  badge: 'Enterprise',
+  featured: false,
+},
+  {
+    id: 2,
     title: 'BrightPath — Learning Management System',
     year: '2026',
     description:
@@ -153,7 +270,7 @@ export const PROJECTS: Project[] = [
     featured: false,
   },
   {
-    id: 2,
+    id: 3,
     title: 'TrueVision — Deepfake Detection System',
     year: '2024–2025',
     description:
@@ -202,46 +319,55 @@ export const PROJECTS: Project[] = [
     featured: true,
   },
   {
-    id: 3,
-    title: 'Sanatana Yoga — Informational Website',
+    id: 4,
+    title: 'Sanatana Yoga Studio — Studio & Member Management Platform',
     year: '2026',
     description:
-      'Responsive Angular website for a yoga practice — structured navigation, reusable components, FAQ/testimonial sections, and Firebase newsletter integration.',
-    techStack: ['Angular', 'Bootstrap 5', 'CSS3', 'Firebase Firestore'],
+      'Full-stack application built with Angular 21, TypeScript, Firebase Auth, Cloud Firestore, Angular SSR, and Bootstrap 5. Features role-based auth for Guests, Members, and Admins, member booking workflows, and modern UI driven by Angular Signals.',
+    techStack: [
+      'Angular 21',
+      'TypeScript',
+      'Firebase Auth',
+      'Cloud Firestore',
+      'Angular SSR',
+      'Bootstrap 5'
+    ],
     githubUrl: 'https://github.com/warkariii28/sanatana-yoga',
     liveUrl: 'https://sanatana-yoga.web.app/',
-    role: 'Frontend developer focused on responsive Angular sections and user-facing content flow.',
-    problem: 'Present a yoga practice online with clean navigation, credibility sections, and newsletter capture.',
+    role: 'Full-stack developer implementing Angular 21 standalone architecture, Signals, SSR, and Firebase authentication/data models.',
+    problem: 'Build a high-performance studio management platform with member booking, role-protected workflows, and fast SEO-friendly SSR rendering.',
     impact:
-      'Shows reusable component design, responsive layout discipline, and Firebase-backed form integration.',
+      'Demonstrates cutting-edge Angular 21 adoption (Signals, SSR, Standalone APIs), Firebase security rules, and responsive booking interfaces.',
     context:
-      'Sanatana Yoga is a polished informational website focused on clear navigation, responsive content sections, and simple audience conversion.',
+      'Sanatana Yoga Studio is a modern web platform integrating Angular SSR with cloud-backed Firebase security and real-time member operations.',
     workflow: [
-      'Visitors browse structured sections for practice information and FAQs.',
-      'Reusable Angular components keep content maintainable.',
-      'Newsletter data is captured through Firebase Firestore.',
-      'Responsive Bootstrap grids adapt content across desktop and mobile.',
+      'Visitors explore classes and studio offerings with fast SSR load times.',
+      'Users authenticate via Firebase Auth with role-based permissions (Guests, Members, Admins).',
+      'Members manage class bookings and schedules via real-time Firestore synchronization.',
+      'Admin dashboard oversees member rosters, attendance, and timetable updates.',
+      'Standalone components leverage Angular Signals for reactive state updates without unnecessary re-renders.'
     ],
     responsibilities: [
-      'Created the Angular component structure and responsive layouts.',
-      'Organized content sections for trust, clarity, and navigation.',
-      'Connected newsletter capture to Firebase Firestore.',
+      'Engineered responsive Angular 21 architecture using standalone components and Signals.',
+      'Implemented role-based auth via Firebase Auth, route guards, and Cloud Firestore Security Rules.',
+      'Configured Angular SSR (Server-Side Rendering) for optimal performance and SEO.',
+      'Built member booking workflows, admin dashboards, and dynamic UI state.'
     ],
     outcomes: [
-      'Demonstrates frontend delivery for real-world informational sites.',
-      'Shows clean section architecture and responsive UI fundamentals.',
+      'Demonstrates mastery of modern Angular 21 patterns and reactive state with Signals.',
+      'Applies production-ready Firebase security rules and role-based access control.'
     ],
     highlights: [
-      'Component-based architecture with clean routing',
-      'FAQ and testimonial sections',
-      'Newsletter form connected to Firebase Firestore with validation',
-      'Fully responsive across devices',
+      'Angular 21 with Angular Signals & standalone component architecture',
+      'Angular SSR (Server-Side Rendering) for optimized first-contentful paint',
+      'Role-based auth for Guests, Members, and Admins via Firebase Auth & route guards',
+      'Member booking workflows, admin dashboards, and Cloud Firestore security rules'
     ],
-    badge: 'Frontend',
+    badge: 'Full-Stack',
     featured: false,
   },
   {
-    id: 4,
+    id: 5,
     title: 'Northstar-ID — Authentication System',
     year: '2025',
     description:
@@ -288,19 +414,44 @@ export interface Experience {
   duration: string;
   type: string;
   points: string[];
+  certificateUrl?: string;
+  keyAreas?: string[];
+  badge?: string;
 }
 
 export const EXPERIENCE: Experience[] = [
   {
-    role: 'Software Developer Intern (.NET)',
+    role: 'Digital Media & Strategic Communication Intern',
+    company: 'Headquarters Southern Command, Indian Army',
+    duration: '31 Aug 2026 – 10 Oct 2026 (6 Weeks)',
+    type: 'Defence Internship · Pune, India',
+    badge: 'Indian Army',
+    certificateUrl: 'certificates/Army_Internship_Certificate.pdf',
+    keyAreas: [
+      'Strategic Communication',
+      'Digital Media',
+      'OSINT',
+      'Software Engineering',
+      'Data Analysis',
+      'Technology & AI',
+    ],
+    points: [
+      'Completed a 6-week internship at Headquarters Southern Command, Indian Army, working at the intersection of Strategic Communication, Digital Media, and Technology & AI.',
+      'Contributed to Open-Source Intelligence (OSINT) gathering and analysis by applying software engineering, data processing, and analytical problem-solving skills to collect, organise, and interpret publicly available information.',
+      'Assisted in digital media and content creation workflows, evaluating the role of emerging technologies in supporting information-driven strategic communication.',
+      'Operated within a high-stakes defence environment, demonstrating strict adherence to precision, information integrity, teamwork, confidentiality, and professional accountability.',
+    ],
+  },
+  {
+    role: 'Software Engineer Intern',
     company: 'Aryaman Technologies Pvt. Ltd.',
-    duration: 'May 2026 – Present',
+    duration: 'June 2026 – Present',
     type: 'Internship',
     points: [
-      'Working on ASP.NET Core Web API development and enterprise application workflows.',
-      'Building and consuming REST APIs using C# and .NET technologies.',
-      'Working with SQL Server databases and backend integration.',
-      'Contributing to production-oriented software development practices and code reviews.',
+      'Designed and developed AryamanBMS (Business Management System) from scratch using ASP.NET Core MVC, C#, MySQL, and Bootstrap.',
+      'Built business modules with CRUD functionality across 93 relational tables using Entity Framework Core and LINQ.',
+      'Implemented ASP.NET Core Identity, role-based authorization, Repository Pattern, layered architecture, and dependency injection.',
+      'Implemented pagination, search, filters, AJAX interactions, file uploads, Excel/PDF export, and dashboard analytics.',
     ],
   },
   {
@@ -308,11 +459,19 @@ export const EXPERIENCE: Experience[] = [
     company: 'Cyberscript IT Solutions Pvt. Ltd.',
     duration: 'Sept 2025 – May 2026',
     type: 'Internship',
+    certificateUrl: 'certificates/Cyberscript_Completion_Letter.pdf',
+    keyAreas: [
+      'Angular',
+      'TypeScript',
+      'REST APIs',
+      'Bootstrap 5',
+      'Frontend Architecture',
+    ],
     points: [
-      'Built reusable Angular components using service injection and component-based architecture.',
-      'Implemented responsive layouts with Bootstrap 5 grid; resolved cross-browser rendering issues.',
-      'Consumed REST APIs via Angular services to drive dynamic UI updates.',
-      'Debugged component lifecycle and data-binding errors across feature modules.',
+      'Developed responsive user interfaces using Angular, TypeScript, HTML, CSS, and Bootstrap 5 across 6 application pages.',
+      'Built reusable Angular components using dependency injection to improve code reuse across application modules.',
+      'Integrated 15 REST API endpoints to implement dynamic, data-driven application features.',
+      'Resolved component lifecycle, routing, and data-binding issues to enhance stability and user experience.',
     ],
   },
   {
@@ -320,8 +479,18 @@ export const EXPERIENCE: Experience[] = [
     company: 'Cyber Secured India',
     duration: 'Dec 2023 – Feb 2024',
     type: 'Internship',
+    certificateUrl: 'certificates/CSI_Internship_Certificate.pdf',
+    keyAreas: [
+      'Cybersecurity',
+      'Digital Forensics',
+      'Threat Landscape',
+      'Vulnerability Assessment',
+      'Incident Response',
+    ],
     points: [
-      'Gained exposure to cybersecurity fundamentals and digital forensics investigation workflows.',
+      'Gained practical exposure to cybersecurity principles, threat landscapes, and information security best practices.',
+      'Studied digital forensics methodologies, evidence acquisition, and forensic investigation workflows.',
+      'Explored network security, vulnerability assessment, and incident response concepts through guided training.',
     ],
   },
 ];
@@ -397,6 +566,7 @@ export const EDUCATION: Education[] = [
     board: 'Maharashtra Education Society',
     year: '2021',
     score: '88.67%',
+    distinction: 'First Class with Distinction',
   },
   {
     degree: 'SSC (Class X)',
@@ -404,18 +574,21 @@ export const EDUCATION: Education[] = [
     board: 'Maharashtra Education Society',
     year: '2019',
     score: '92.6%',
+    distinction: 'First Class with Distinction',
   },
 ];
 
 // ============================================================
 
 export const ACHIEVEMENTS: string[] = [
-  'Runner-Up — BE Project IdeaQuest 2024 (TrueVision Deepfake Detection System)',
-  'Reached Services Selection Board (SSB) Conference Round × 3 (2024–2026)',
+  'Completed 6-Week Internship at Headquarters Southern Command, Indian Army in Strategic Communication, OSINT & AI',
+  'Published research paper titled "TrueVision: A Vision-based Deepfake Detection System" in ICLI 2025 Proceedings (Atlantis Press, Springer Nature)',
+  'Reached the SSB Conference Stage on 4 occasions for officer selection in the Indian Armed Forces (2024–2026)',
   'NCC B & C Certificate holder with A Grade',
-  'Selected for Indian Naval Academy Attachment Camp, Ezhimala, Kerala',
+  'Selected for the prestigious Indian Naval Academy Attachment Camp, Ezhimala, Kerala',
+  'Runner-Up in IdeaQuest 2024 for the TrueVision Deepfake Detection System',
   'District-level Elocution Competition Finalist — Speak for India',
-  'State Topper in Sanskrit — Maharashtra State Board (MSBSHSE)',
+  'Recognized among Maharashtra State Top Performers in Sanskrit by Maharashtra State Board',
   'Certified in Elementary and Intermediate Drawing Examinations',
 ];
 
@@ -429,6 +602,13 @@ export interface AchievementCard {
 
 export const ACHIEVEMENT_CARDS: AchievementCard[] = [
   {
+    icon: '⚔',
+    iconType: 'line',
+    title: 'Indian Army Internship',
+    description: 'Completed 6-week internship at HQ Southern Command working on Strategic Communication, OSINT, and AI.',
+    tag: 'Defence & OSINT',
+  },
+  {
     icon: '◆',
     iconType: 'line',
     title: 'IdeaQuest Runner-Up',
@@ -438,8 +618,8 @@ export const ACHIEVEMENT_CARDS: AchievementCard[] = [
   {
     icon: '★',
     iconType: 'line',
-    title: 'SSB Conference Round x3',
-    description: 'Cleared multiple assessment stages across attempts, showing consistency and composure.',
+    title: 'SSB Conference Round x4',
+    description: 'Cleared multiple assessment stages across 4 attempts for officer selection in the Indian Armed Forces.',
     tag: 'Leadership',
   },
   {
@@ -489,6 +669,24 @@ export interface Certification {
 }
 
 export const CERTIFICATIONS: Certification[] = [
+  {
+    name: 'Internship Certificate — Strategic Communication & OSINT',
+    issuer: 'Headquarters Southern Command, Indian Army',
+    status: 'Completed',
+    url: 'certificates/Army_Internship_Certificate.pdf',
+  },
+  {
+    name: 'Internship Completion Letter — Software Development',
+    issuer: 'Cyberscript IT Solutions Pvt. Ltd.',
+    status: 'Completed',
+    url: 'certificates/Cyberscript_Completion_Letter.pdf',
+  },
+  {
+    name: 'Internship Certificate — Cybersecurity & Digital Forensics',
+    issuer: 'Cyber Secured India',
+    status: 'Completed',
+    url: 'certificates/CSI_Internship_Certificate.pdf',
+  },
   {
     name: 'CS50 (Python)',
     issuer: 'Harvard University (edX)',
@@ -562,3 +760,4 @@ export const NAV_LINKS = [
   { label: 'Achievements', anchor: '#achievements' },
   { label: 'Contact', anchor: '#contact' },
 ];
+
