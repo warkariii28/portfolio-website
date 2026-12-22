@@ -67,7 +67,11 @@
 
             <div>
               <h5>
+                @if(certification.url){
+                <a [href]="certification.url" target="_blank" rel="noopener noreferrer">{{ certification.name }}</a>
+                } @else {
                 {{ certification.name }}
+                }
               </h5>
 
               <p>
@@ -99,16 +103,13 @@
 
           @for(interest of interests; track interest.label){
 
-          <a
+          <div
             class="interest-card"
-            [href]="interest.url"
-            target="_blank"
-            rel="noopener noreferrer"
             [title]="interest.description"
             [attr.data-tooltip]="interest.description">
             <span class="interest-icon">{{ interest.icon }}</span>
             <span>{{ interest.label }}</span>
-          </a>
+          </div>
 
           }
 

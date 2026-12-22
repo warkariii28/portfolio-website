@@ -1,4 +1,5 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
+import { PROJECTS, PUBLICATIONS } from './data/portfolio.data';
 
 export const serverRoutes: ServerRoute[] = [
   {
@@ -8,19 +9,12 @@ export const serverRoutes: ServerRoute[] = [
   {
     path: 'projects/:id',
     renderMode: RenderMode.Prerender,
-    getPrerenderParams: async () => [
-      { id: '1' },
-      { id: '2' },
-      { id: '3' },
-      { id: '4' },
-    ],
+    getPrerenderParams: async () => PROJECTS.map((p) => ({ id: String(p.id) })),
   },
   {
     path: 'publications/:id',
     renderMode: RenderMode.Prerender,
-    getPrerenderParams: async () => [
-      { id: 'truevision' },
-    ],
+    getPrerenderParams: async () => PUBLICATIONS.map((p) => ({ id: p.id })),
   },
   {
     path: '**',

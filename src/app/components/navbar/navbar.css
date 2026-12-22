@@ -179,4 +179,31 @@
         width:calc(100% - var(--sidebar-width));
     }
 
+    /* The sidebar already shows the name and a Resume button at this width. */
+    .navbar-resume{
+        display:none;
+    }
+
+    .nav-link{
+        margin-left:.3rem;
+    }
+
+    .theme-toggle{
+        flex-shrink:0;
+        margin-left:12px;
+    }
+
+}
+
+@media(min-width:993px) and (max-width:1199px){
+
+    .navbar-brand{
+        display:none;
+    }
+
+    .nav-link{
+        font-size:.86rem;
+        margin-left:0;
+    }
+
 }

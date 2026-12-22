@@ -41,7 +41,7 @@
 .detail-hero-grid {
   display: grid;
   gap: 18px;
-  grid-template-columns: 1.2fr repeat(3, 0.8fr);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   margin: 34px 0;
 }
 

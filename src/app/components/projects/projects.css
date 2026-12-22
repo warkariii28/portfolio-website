@@ -37,20 +37,6 @@
     color:var(--text-secondary);
 }
 
-.project-meta{
-    background:color-mix(in srgb, var(--bg-surface) 74%, transparent);
-    border:1px solid var(--border);
-    border-radius:12px;
-    color:var(--text-secondary);
-    margin:10px 0;
-    padding:10px 12px;
-}
-
-.project-meta strong{
-    color:var(--text-primary);
-    font-weight:600;
-}
-
 .project-highlights{
     margin:20px 0;
 }
@@ -157,20 +143,4 @@
 .other-projects-title{
     margin-bottom:25px;
     font-weight:700;
-}
-
-
-.btn-internal-notice {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 11px 22px;
-    border-radius: 10px;
-    font-size: 0.88rem;
-    font-weight: 500;
-    color: var(--text-muted);
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px dashed var(--border);
-    cursor: default;
-    user-select: none;
 }

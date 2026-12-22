@@ -2,6 +2,7 @@ import { Component, inject } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { PUBLICATIONS } from '../../data/portfolio.data';
+import { SeoService } from '../../services/seo';
 
 @Component({
   selector: 'app-publication-detail',
@@ -17,4 +18,14 @@ export class PublicationDetail {
   safePdfUrl: SafeResourceUrl | null = this.publication?.localPdfUrl
     ? this.sanitizer.bypassSecurityTrustResourceUrl(this.publication.localPdfUrl)
     : null;
+
+  constructor() {
+    if (this.publication) {
+      inject(SeoService).setPage(
+        this.publication.title,
+        this.publication.description,
+        `publications/${this.publication.id}`,
+      );
+    }
+  }
 }

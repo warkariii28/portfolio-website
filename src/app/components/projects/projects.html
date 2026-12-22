@@ -5,7 +5,7 @@
     </span>
 
     <h2 class="section-title">
-      Featured Projects
+      Projects
     </h2>
 
     <div class="section-divider"></div>
@@ -38,24 +38,6 @@
       <p class="featured-description">
         {{ featuredProject.description }}
       </p>
-
-      @if(featuredProject.problem){
-      <p class="project-meta">
-        <strong>Problem:</strong> {{ featuredProject.problem }}
-      </p>
-      }
-
-      @if(featuredProject.role){
-      <p class="project-meta">
-        <strong>Role:</strong> {{ featuredProject.role }}
-      </p>
-      }
-
-      @if(featuredProject.impact){
-      <p class="project-meta">
-        <strong>Impact:</strong> {{ featuredProject.impact }}
-      </p>
-      }
 
       <div class="featured-tech">
         @for(tech of featuredProject.techStack; track tech){
@@ -135,24 +117,6 @@
             {{ project.description }}
           </p>
 
-          @if(project.problem){
-          <p class="project-meta">
-            <strong>Problem:</strong> {{ project.problem }}
-          </p>
-          }
-
-          @if(project.role){
-          <p class="project-meta">
-            <strong>Role:</strong> {{ project.role }}
-          </p>
-          }
-
-          @if(project.impact){
-          <p class="project-meta">
-            <strong>Impact:</strong> {{ project.impact }}
-          </p>
-          }
-
           <div>
             @for(tech of project.techStack; track tech){
             <span class="tech-badge">
@@ -185,11 +149,6 @@
               <i class="fab fa-github"></i>
               GitHub
             </a>
-            } @else {
-            <span class="btn-internal-notice">
-              <i class="fas fa-lock"></i>
-              Internal Project
-            </span>
             }
 
             @if(project.liveUrl){

@@ -14,7 +14,7 @@
 
         <div class="hero-currently">
           <span class="status-dot"></span>
-          Currently: Software Engineer Intern @ Aryaman Technologies
+          Currently: {{ hero.currently }}
         </div>
 
         <h2 class="hero-subtitle">
@@ -81,12 +81,16 @@
         </div>
       </div>
 
-      <!-- Right Image / 3D Avatar -->
+      <!-- Right Image -->
       <div class="hero-image">
         <div class="profile-frame">
-          @defer (on idle) {
-            <app-avatar-3d></app-avatar-3d>
-          }
+          <img
+            src="images/profile.webp"
+            alt="Atharv Warkari"
+            width="640"
+            height="640"
+            class="hero-photo"
+          />
         </div>
       </div>
     </div>
@@ -94,12 +98,12 @@
     <!-- Stats Row -->
     <div class="hero-stats">
       <div class="stat-card">
-        <h3>5+</h3>
+        <h3>{{ projectCount }}</h3>
         <p>Projects Built</p>
       </div>
 
       <div class="stat-card">
-        <h3>3</h3>
+        <h3>{{ internshipCount }}</h3>
         <p>Internships</p>
       </div>
 

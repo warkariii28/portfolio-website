@@ -111,3 +111,13 @@ body:not(.light-theme) .github-icon{
 textarea{
     resize:none;
 }
+
+.contact-form-wrapper label{
+    display:block;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.form-trap{
+    display:none;
+}
