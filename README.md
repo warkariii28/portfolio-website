@@ -17,6 +17,8 @@ npm test
 ## Where things are
 
 - `src/app/data/portfolio.data.ts`: all the site content
+- `src/styles/tokens.css`: colours, fonts, corners, shadows and spacing for both themes; change a value here and the whole site follows
+- `src/styles/`: the other shared styles (buttons, cards, badges, sections); styles for one section sit next to its component
 - `src/app/components/`: the home page sections
 - `src/app/pages/`: the home, project and publication pages
 - `public/`: CV, certificates, paper and images

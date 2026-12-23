@@ -45,9 +45,7 @@
 
 .education-icon {
   align-items: center;
-  background:
-    linear-gradient(135deg, var(--gold-dim), var(--teal-dim)),
-    var(--bg-card-elevated);
+  background: linear-gradient(135deg, var(--gold-dim), var(--teal-dim)), var(--bg-card-elevated);
   border: 1px solid var(--border-hover);
   border-radius: 16px;
   color: var(--accent);

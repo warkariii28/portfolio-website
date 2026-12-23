@@ -1,133 +1,123 @@
-.contact-grid{
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:20px;
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
-.contact-item{
-    display:flex;
-    gap:15px;
-    padding:20px;
-    align-items:flex-start;
+.contact-item {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  align-items: flex-start;
 }
 
-.contact-icon{
-    align-items:center;
-    background:var(--accent-dim);
-    border:1px solid var(--border-hover);
-    border-radius:12px;
-    color:var(--accent);
-    display:inline-flex;
-    height:44px;
-    justify-content:center;
-    flex-shrink:0;
-    margin-top:4px;
-    width:44px;
+.contact-icon {
+  align-items: center;
+  background: var(--accent-dim);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-md);
+  color: var(--accent);
+  display: inline-flex;
+  height: 44px;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 4px;
+  width: 44px;
 }
 
-.contact-icon svg{
-    fill:currentColor;
-    height:21px;
-    width:21px;
+.contact-icon svg {
+  fill: currentColor;
+  height: 21px;
+  width: 21px;
 }
 
-.location-icon{
-    color:var(--gold);
+.location-icon {
+  color: var(--gold);
 }
 
-.email-icon{
-    color:var(--accent);
+.email-icon {
+  color: var(--accent);
 }
 
-.linkedin-icon{
-    color:#4a9ae8;
+.linkedin-icon {
+  color: var(--brand-linkedin-soft);
 }
 
-.github-icon{
-    color:var(--text-primary);
+.github-icon {
+  color: var(--text-primary);
 }
 
-.contact-item h6{
-    margin-bottom:6px;
+.contact-item h6 {
+  margin-bottom: 6px;
 }
 
-.contact-item p{
-    margin:0;
-    color:var(--text-secondary);
+.contact-item p {
+  margin: 0;
+  color: var(--text-secondary);
 }
 
-.contact-item a{
-    color:var(--text-secondary);
-    overflow-wrap:anywhere;
+.contact-item a {
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
 }
 
-.contact-item a:hover{
-    color:var(--accent);
+.contact-item a:hover {
+  color: var(--accent);
 }
 
 /* Contact form */
-.contact-form-wrapper{
-    margin-top:28px;
-    padding:34px;
+.contact-form-wrapper {
+  margin-top: 28px;
+  padding: 34px;
 }
 
-.form-title{
-    margin-bottom:25px;
+.form-title {
+  margin-bottom: 25px;
 }
 
-.form-control{
-    background:var(--bg-card-elevated);
-    border:1px solid var(--border);
-    color:var(--text-primary);
-    border-radius:12px;
-    padding:13px 15px;
+.form-control {
+  background: var(--bg-card-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: var(--radius-md);
+  padding: 13px 15px;
 }
 
-.form-control::placeholder{
-    color:var(--text-muted);
-    opacity: 1;
+.form-control::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
 }
 
-.light-theme .form-control{
-    background:#ffffff;
-    color:#0f172a;
+.form-control:focus {
+  box-shadow: none;
+  border-color: var(--accent);
+  background: var(--bg-card);
+  color: var(--text-primary);
 }
 
-.light-theme .form-control::placeholder{
-    color:#64748b;
-    opacity:1;
+textarea {
+  resize: none;
 }
 
-.form-control:focus{
-    box-shadow:none;
-    border-color:var(--accent);
-    background:var(--bg-card);
-    color:var(--text-primary);
+.contact-form-wrapper label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
 }
 
-textarea{
-    resize:none;
+.form-trap {
+  display: none;
 }
 
-.contact-form-wrapper label{
-    display:block;
-    font-weight:600;
-    margin-bottom:6px;
+@media (max-width: 576px) {
+  .contact-form-wrapper {
+    padding: 22px 18px;
+  }
 }
 
-.form-trap{
-    display:none;
-}
-
-@media (max-width:576px){
-    .contact-form-wrapper{
-        padding:22px 18px;
-    }
-}
-
-@media (max-width:768px){
-    .contact-grid{
-        grid-template-columns:1fr;
-        gap:12px;
-    }
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
 }

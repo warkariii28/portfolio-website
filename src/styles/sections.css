@@ -1,0 +1,55 @@
+/* Page sections and their headings */
+section {
+  padding: var(--section-space) 0;
+  position: relative;
+}
+
+section:nth-child(even) {
+  background: linear-gradient(180deg, transparent, var(--section-tint), transparent);
+}
+
+.section-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.1;
+  margin-bottom: 0.8rem;
+}
+
+.section-divider {
+  width: 76px;
+  height: 3px;
+  background: var(--brand-gradient);
+  border-radius: 2px;
+  margin-bottom: 2.25rem;
+}
+
+/* Room between the fixed sidebar and the content */
+@media (min-width: 993px) {
+  .content-area section > .container,
+  .content-area footer > .container {
+    padding-left: var(--content-gutter);
+    padding-right: var(--content-gutter);
+  }
+}
+
+@media (max-width: 576px) {
+  section {
+    padding: var(--section-space-phone) 0;
+  }
+
+  .section-divider {
+    margin-bottom: 1.5rem;
+  }
+}

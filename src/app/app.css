@@ -1,12 +1,10 @@
-.content-area{
-    flex:1;
-    margin-left:var(--sidebar-width);
+.content-area {
+  flex: 1;
+  margin-left: var(--sidebar-width);
 }
 
-@media (max-width:992px){
-
-    .content-area{
-        margin-left:0;
-    }
-
+@media (max-width: 992px) {
+  .content-area {
+    margin-left: 0;
+  }
 }

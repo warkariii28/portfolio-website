@@ -1,251 +1,222 @@
-.experience-timeline{
-    display:flex;
-    flex-direction:column;
-    gap:30px;
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
 }
 
-.experience-card{
-    padding:30px;
-    position:relative;
+.role-title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
 }
 
-.experience-card::before{
-    content:'';
-    position:absolute;
-    left:0;
-    top:0;
-    width:4px;
-    height:100%;
-    background:linear-gradient(
-        180deg,
-        var(--accent),
-        var(--teal)
-    );
+.company-name {
+  color: var(--accent);
+  font-weight: 600;
+  margin-top: 4px;
 }
 
-.experience-header{
-    display:flex;
-    justify-content:space-between;
-    gap:20px;
-    flex-wrap:wrap;
-    margin-bottom:12px;
-}
-
-.role-title{
-    margin:0;
-    font-size:1.4rem;
-    font-weight:700;
-}
-
-.company-name{
-    color:var(--accent);
-    font-weight:600;
-    margin-top:4px;
-}
-
-.duration{
-    color:var(--text-secondary);
-    font-size:.9rem;
+.duration {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
 }
 
 .experience-sub-meta {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
 }
 
-.experience-type{
-    display:inline-block;
-    padding:5px 12px;
-    border-radius:20px;
-    background:var(--accent-dim);
-    color:var(--accent);
-    font-size:.8rem;
-    font-weight: 500;
+.experience-type {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-dim);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .experience-special-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 12px;
-    border-radius: 20px;
-    background: rgba(201, 168, 76, 0.16);
-    border: 1px solid rgba(201, 168, 76, 0.4);
-    color: var(--gold);
-    font-size: .8rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--gold) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+  color: var(--gold);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
 .btn-view-cert {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 12px;
-    border-radius: 20px;
-    background: rgba(45, 212, 191, 0.12);
-    border: 1px solid rgba(45, 212, 191, 0.35);
-    color: var(--teal);
-    font-size: .8rem;
-    font-weight: 500;
-    text-decoration: none;
-    transition: all var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--teal) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--teal) 35%, transparent);
+  color: var(--teal);
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all var(--transition);
 }
 
 .btn-view-cert:hover {
-    background: var(--teal);
-    color: #0a0f1e;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(45, 212, 191, 0.28);
+  background: var(--teal);
+  color: var(--bg-card);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--teal) 28%, transparent);
 }
 
 .experience-key-areas {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-bottom: 16px;
-    padding: 8px 12px;
-    background: color-mix(in srgb, var(--bg-surface) 70%, transparent);
-    border-radius: 10px;
-    border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  background: color-mix(in srgb, var(--bg-surface) 70%, transparent);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
 }
 
 .key-areas-label {
-    font-size: 0.75rem;
-    font-family: var(--font-mono);
-    color: var(--text-muted);
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
 .area-chip {
-    display: inline-block;
-    padding: 3px 9px;
-    border-radius: 6px;
-    background: rgba(255, 138, 91, 0.09);
-    border: 1px solid rgba(255, 138, 91, 0.2);
-    color: var(--text-primary);
-    font-size: 0.76rem;
-    font-family: var(--font-mono);
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: var(--radius-xs);
+  background: color-mix(in srgb, var(--accent) 9%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+  color: var(--text-primary);
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
 }
 
-.experience-points{
-    padding-left:0;
-    margin-bottom:0;
+.experience-points {
+  padding-left: 0;
+  margin-bottom: 0;
 }
 
-.experience-points li{
-    margin-bottom:10px;
-    color:var(--text-secondary);
-    padding-left:18px;
-    position:relative;
+.experience-points li {
+  margin-bottom: 10px;
+  color: var(--text-secondary);
+  padding-left: 18px;
+  position: relative;
 }
 
-.experience-points li::before{
-    content:'';
-    position:absolute;
-    left:0;
-    top:.7em;
-    width:6px;
-    height:6px;
-    border-radius:50%;
-    background:var(--gold);
+.experience-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
 }
 
-.timeline{
-    position:relative;
-    margin-top:40px;
+.timeline {
+  position: relative;
+  margin-top: 40px;
 }
 
-.timeline::before{
-    content:'';
-    position:absolute;
+.timeline::before {
+  content: '';
+  position: absolute;
 
-    left:15px;
-    top:0;
-    bottom:0;
+  left: 15px;
+  top: 0;
+  bottom: 0;
 
-    width:2px;
+  width: 2px;
 
-    background:linear-gradient(180deg, var(--accent), var(--gold), var(--teal));
-    opacity:.45;
+  background: var(--brand-gradient-vertical);
+  opacity: 0.45;
 }
 
-.timeline-item{
-    position:relative;
-    padding-left:52px;
-    margin-bottom:28px;
+.timeline-item {
+  position: relative;
+  padding-left: 52px;
+  margin-bottom: 28px;
 }
 
-.timeline-dot{
-    position:absolute;
+.timeline-dot {
+  position: absolute;
 
-    left:7px;
-    top:50px;
+  left: 7px;
+  top: 50px;
 
-    width:18px;
-    height:18px;
+  width: 18px;
+  height: 18px;
 
-    border-radius:50%;
+  border-radius: 50%;
 
-    background:var(--gold);
+  background: var(--gold);
 
-    border:3px solid var(--bg-primary);
+  border: 3px solid var(--bg-primary);
 
-    z-index:2;
+  z-index: 2;
 }
 
-.timeline-content{
-    padding:30px;
-    background:
-        linear-gradient(145deg, rgba(246,200,95,.08), transparent 38%),
-        var(--bg-card);
+.timeline-content {
+  padding: 30px;
+  background:
+    linear-gradient(145deg, color-mix(in srgb, var(--gold) 8%, transparent), transparent 38%),
+    var(--bg-card);
 }
 
-.timeline-content:hover .timeline-dot{
-    transform:scale(1.1);
-}
+@media (max-width: 576px) {
+  .timeline {
+    margin-top: 0;
+  }
 
-@media (max-width:576px){
-    .timeline{
-        margin-top:0;
-    }
+  .timeline::before {
+    left: 5px;
+  }
 
-    .timeline::before{
-        left:5px;
-    }
+  .timeline-item {
+    padding-left: 24px;
+    margin-bottom: 20px;
+  }
 
-    .timeline-item{
-        padding-left:24px;
-        margin-bottom:20px;
-    }
+  .timeline-dot {
+    left: -1px;
+    top: 26px;
+    width: 14px;
+    height: 14px;
+  }
 
-    .timeline-dot{
-        left:-1px;
-        top:26px;
-        width:14px;
-        height:14px;
-    }
+  .timeline-content {
+    padding: 20px 18px;
+  }
 
-    .timeline-content{
-        padding:20px 18px;
-    }
+  .role-title {
+    font-size: 1.2rem;
+  }
 
-    .role-title{
-        font-size:1.2rem;
-    }
+  .experience-header {
+    gap: 6px;
+  }
 
-    .experience-header{
-        gap:6px;
-    }
-
-    /* The points below say the same thing. */
-    .experience-key-areas{
-        display:none;
-    }
+  /* The points below say the same thing. */
+  .experience-key-areas {
+    display: none;
+  }
 }

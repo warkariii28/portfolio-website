@@ -12,7 +12,7 @@ import { Sidebar } from './components/sidebar/sidebar';
 })
 export class App {
   constructor() {
-    // Menu links stop below the fixed navbar. Same value as scroll-padding-top in styles.css.
+    // Menu links stop below the fixed navbar. Same value as --anchor-offset in styles/tokens.css.
     inject(ViewportScroller).setOffset([0, 40]);
   }
 }

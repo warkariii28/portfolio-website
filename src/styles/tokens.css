@@ -1,0 +1,141 @@
+/* Design tokens: every shared value lives here. Change a value here and the whole site follows.
+   - Colours that differ between themes are set in both :root (dark) and .light-theme.
+   - For a see-through tint, use color-mix(in srgb, var(--accent) 12%, transparent). */
+
+/* ── Same in both themes ── */
+:root {
+  /* Fixed colours, used by buttons and brand links */
+  --white: #ffffff;
+  --ink: #111827;
+  --rust-600: #b94708;
+  --rust-700: #a83d07;
+  --amber-600: #d97706;
+  --amber-700: #b45309;
+  --teal-700: #0f766e;
+  --brand-linkedin: #0a66c2;
+  --brand-linkedin-soft: #4a9ae8;
+  --status-online: #2ecc71;
+
+  /* Fonts */
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Corners */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows for the navbar and what floats over the page */
+  --shadow-bar: 0 4px 20px rgba(0, 0, 0, 0.15);
+  --shadow-float: 0 10px 24px rgba(0, 0, 0, 0.16);
+
+  /* Motion */
+  --transition-fast: 0.2s ease;
+  --transition: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s ease;
+
+  /* Layout */
+  --sidebar-width: 280px;
+  --content-gutter: 32px;
+  --section-space: 64px;
+  --section-space-phone: 44px;
+  --anchor-offset: 40px; /* keep equal to setOffset() in app.ts */
+}
+
+/* ── Dark theme (default) ── */
+:root {
+  --bg-primary: #0a0f1e;
+  --bg-surface: #101827;
+  --bg-card: #151f32;
+  --bg-card-elevated: #1b263a;
+
+  --border: rgba(148, 163, 184, 0.18);
+  --border-hover: rgba(255, 138, 91, 0.5);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #c6d0df;
+  --text-muted: #8b9bb0;
+
+  --accent: #ff8a5b;
+  --accent-dim: rgba(255, 138, 91, 0.13);
+  --accent-glow: rgba(255, 138, 91, 0.28);
+  --teal: #2dd4bf;
+  --teal-dim: rgba(45, 212, 191, 0.1);
+  --gold: #f6c85f;
+  --gold-dim: rgba(246, 200, 95, 0.12);
+  --green: #50c878;
+  --purple: #a78bfa;
+
+  --shadow-card: 0 20px 60px rgba(0, 0, 0, 0.28);
+  --shadow-hover: 0 26px 70px rgba(255, 138, 91, 0.18);
+
+  --page-background:
+    radial-gradient(circle at 20% 10%, rgba(255, 138, 91, 0.14), transparent 28%),
+    radial-gradient(circle at 82% 18%, rgba(45, 212, 191, 0.1), transparent 26%),
+    linear-gradient(145deg, #0a0f1e, #0c1222 58%, #111827);
+  --section-tint: rgba(255, 138, 91, 0.035);
+  --card-sheen: rgba(255, 255, 255, 0.045);
+  --noise-opacity: 0.4;
+
+  --button-background: linear-gradient(135deg, var(--rust-600), var(--amber-600));
+  --button-outline-background: color-mix(in srgb, var(--bg-card) 78%, transparent);
+  --button-outline-text: var(--accent);
+  --button-outline-border: var(--accent);
+  --button-outline-background-hover: var(--accent-dim);
+  --button-outline-text-hover: var(--text-primary);
+}
+
+/* ── Light theme ── */
+.light-theme {
+  --bg-primary: #f6f8fb;
+  --bg-surface: #eaf0f7;
+  --bg-card: #ffffff;
+  --bg-card-elevated: #fefefe;
+
+  --border: rgba(15, 23, 42, 0.12);
+  --border-hover: rgba(194, 65, 12, 0.36);
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --accent: #c2410c;
+  --accent-dim: rgba(194, 65, 12, 0.09);
+  --accent-glow: rgba(194, 65, 12, 0.16);
+  --teal: #0f766e;
+  --teal-dim: rgba(15, 118, 110, 0.08);
+  --gold: #a16207;
+  --gold-dim: rgba(161, 98, 7, 0.09);
+  --green: #15803d;
+  --purple: #6d28d9;
+
+  --shadow-card: 0 18px 55px rgba(15, 23, 42, 0.1);
+  --shadow-hover: 0 24px 70px rgba(194, 65, 12, 0.13);
+
+  --page-background:
+    radial-gradient(circle at 16% 8%, rgba(194, 65, 12, 0.1), transparent 30%),
+    radial-gradient(circle at 86% 18%, rgba(15, 118, 110, 0.09), transparent 28%),
+    linear-gradient(145deg, #f6f8fb, #eef3f9 58%, #f8fafc);
+  --section-tint: rgba(15, 118, 110, 0.045);
+  --card-sheen: rgba(194, 65, 12, 0.035);
+  --noise-opacity: 0.02;
+
+  --button-background: linear-gradient(135deg, var(--rust-700), var(--amber-700));
+  --button-outline-background: #ffffff;
+  --button-outline-text: #9a3412;
+  --button-outline-border: rgba(154, 52, 18, 0.55);
+  --button-outline-background-hover: #fff7ed;
+  --button-outline-text-hover: #7c2d12;
+}
+
+/* Built from theme colours, so they are worked out again inside .light-theme. */
+:root,
+.light-theme {
+  --brand-gradient: linear-gradient(90deg, var(--accent), var(--gold), var(--teal));
+  --brand-gradient-vertical: linear-gradient(180deg, var(--accent), var(--gold), var(--teal));
+}

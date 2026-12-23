@@ -1,5 +1,8 @@
 .skill-card {
-  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
   display: flex;
   flex-direction: column;
 }
@@ -22,7 +25,7 @@
 .skill-category-icon {
   width: 42px;
   height: 42px;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   background: var(--accent-dim);
   border: 1px solid var(--border-hover);
   color: var(--accent);
@@ -31,12 +34,16 @@
   justify-content: center;
   font-size: 1.15rem;
   flex-shrink: 0;
-  transition: transform var(--transition), background var(--transition), color var(--transition), box-shadow var(--transition);
+  transition:
+    transform var(--transition),
+    background var(--transition),
+    color var(--transition),
+    box-shadow var(--transition);
 }
 
 .skill-card:hover .skill-category-icon {
   background: var(--accent);
-  color: #ffffff;
+  color: var(--white);
   transform: scale(1.06) rotate(-3deg);
   box-shadow: 0 8px 20px var(--accent-glow);
 }
@@ -77,7 +84,7 @@
   gap: 7px;
   background: color-mix(in srgb, var(--bg-surface) 85%, transparent);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   padding: 6px 13px;
   font-size: 0.82rem;
   font-family: var(--font-mono);
@@ -96,7 +103,9 @@
 .tech-pill-icon {
   font-size: 0.92rem;
   color: var(--teal);
-  transition: transform 0.2s ease, color 0.2s ease;
+  transition:
+    transform var(--transition-fast),
+    color var(--transition-fast);
   line-height: 1;
 }
 
@@ -107,7 +116,7 @@
 /* Core Specialty Pills (accent highlight) */
 .tech-pill.core-pill {
   background: color-mix(in srgb, var(--teal-dim) 60%, var(--bg-surface));
-  border-color: rgba(45, 212, 191, 0.32);
+  border-color: color-mix(in srgb, var(--teal) 32%, transparent);
   color: var(--text-primary);
   font-weight: 500;
 }
@@ -131,12 +140,10 @@
   border-color: var(--border-hover);
   color: var(--text-primary);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(255, 138, 91, 0.16);
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 16%, transparent);
 }
 
 .tech-pill:hover .tech-pill-icon {
   transform: scale(1.15);
   color: var(--accent);
 }
-
-

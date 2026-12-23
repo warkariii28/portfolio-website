@@ -1,0 +1,68 @@
+/* Technology chips and project-type badges */
+.tech-badge {
+  display: inline-block;
+  background: linear-gradient(
+    135deg,
+    var(--teal-dim),
+    color-mix(in srgb, var(--bg-card) 70%, transparent)
+  );
+  color: var(--teal);
+  border: 1px solid color-mix(in srgb, var(--teal) 24%, transparent);
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
+  padding: 5px 12px;
+  margin: 4px 3px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  position: relative;
+  transition:
+    background var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition),
+    color var(--transition),
+    transform var(--transition);
+}
+
+.tech-badge:hover {
+  background: linear-gradient(135deg, var(--accent-dim), var(--gold-dim)), var(--bg-card-elevated);
+  border-color: var(--border-hover);
+  box-shadow: 0 12px 28px var(--accent-glow);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Each type below only sets --badge-color. */
+.badge-pill {
+  --badge-color: var(--accent);
+  display: inline-block;
+  background: color-mix(in srgb, var(--badge-color) 13%, transparent);
+  border: 1px solid color-mix(in srgb, var(--badge-color) 25%, transparent);
+  border-radius: var(--radius-pill);
+  color: var(--badge-color);
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  padding: 3px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badge-fullstack,
+.badge-backend {
+  --badge-color: var(--accent);
+}
+
+.badge-published {
+  --badge-color: var(--purple);
+}
+
+.badge-frontend {
+  --badge-color: var(--teal);
+}
+
+.badge-analytics {
+  --badge-color: var(--green);
+}

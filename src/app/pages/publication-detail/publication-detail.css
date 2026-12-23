@@ -1,5 +1,4 @@
-@import '../project-detail/project-detail.css';
-
+/* Styles shared with the project page are in src/styles/detail-pages.css. */
 .paper-layout {
   display: grid;
   gap: 24px;
@@ -20,22 +19,14 @@
   margin-bottom: 14px;
 }
 
-.paper-viewer-header span {
-  color: var(--gold);
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 .paper-viewer-header small {
   color: var(--text-muted);
 }
 
 .paper-frame {
-  background: #ffffff;
+  background: var(--white);
   border: 0;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   display: block;
   height: min(78vh, 780px);
   min-height: 620px;

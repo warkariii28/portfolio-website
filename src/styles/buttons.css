@@ -1,0 +1,45 @@
+/* Main (filled) and secondary (outline) buttons */
+.btn-accent,
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background var(--transition),
+    box-shadow var(--transition),
+    transform var(--transition);
+}
+
+.btn-accent {
+  background: var(--button-background);
+  color: var(--white);
+  border: none;
+  padding: 12px 28px;
+  font-weight: 600;
+}
+
+.btn-accent:hover {
+  background: linear-gradient(135deg, var(--teal-700), var(--rust-600));
+  color: var(--white);
+  box-shadow: 0 16px 36px var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: var(--button-outline-background);
+  color: var(--button-outline-text);
+  border: 1px solid var(--button-outline-border);
+  padding: 11px 26px;
+  font-weight: 500;
+}
+
+.btn-outline:hover {
+  background: var(--button-outline-background-hover);
+  color: var(--button-outline-text-hover);
+  transform: translateY(-2px);
+}
