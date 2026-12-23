@@ -106,6 +106,7 @@ export const SKILLS: Skill[] = [
       { name: 'MS SQL Server', icon: 'devicon-microsoftsqlserver-plain', isCore: true },
       { name: 'MySQL', icon: 'devicon-mysql-plain' },
       { name: 'PostgreSQL', icon: 'devicon-postgresql-plain' },
+      { name: 'MongoDB', icon: 'devicon-mongodb-plain' },
       { name: 'Firebase Firestore', icon: 'devicon-firebase-plain' },
     ],
   },
@@ -361,7 +362,7 @@ export const EXPERIENCE: Experience[] = [
       'Developed its modules across 90+ relational tables using Entity Framework Core and LINQ.',
       'Set up ASP.NET Core Identity with four roles, and a repository and service layer using dependency injection.',
       'Added search, filters, pagination, file uploads, Excel import/export, PDF generation and real-time notifications.',
-      'Built three engineering design tools, for belt conveyors, bucket elevators and culverts (CulvertCAD), that replace manual calculations and bill-of-materials preparation.',
+      'Built three .NET engineering design tools, for belt conveyors, bucket elevators and culverts (CulvertCAD), that replace manual calculations.',
     ],
   },
   {
@@ -394,11 +395,13 @@ export const EXPERIENCE: Experience[] = [
     keyAreas: [
       'Angular',
       'TypeScript',
+      'Firebase',
+      'Cloud Firestore',
       'Bootstrap 5',
     ],
     points: [
-      'Learned Angular and implemented web pages with it.',
-      'Built the complete user interface of the Sanatana Yoga website on my own.',
+      'Learned Angular on the job and built Sanatana Yoga, a yoga studio website and booking app, with Angular 21, TypeScript, Firebase Authentication and Cloud Firestore.',
+      'Built 18 page components, with guest, member and admin access enforced by route guards and Firestore security rules.',
     ],
   },
   {
