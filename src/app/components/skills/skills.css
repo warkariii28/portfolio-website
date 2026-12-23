@@ -1,0 +1,142 @@
+.skill-card {
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-hover);
+}
+
+.skill-category-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.skill-category-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--accent-dim);
+  border: 1px solid var(--border-hover);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+  transition: transform var(--transition), background var(--transition), color var(--transition), box-shadow var(--transition);
+}
+
+.skill-card:hover .skill-category-icon {
+  background: var(--accent);
+  color: #ffffff;
+  transform: scale(1.06) rotate(-3deg);
+  box-shadow: 0 8px 20px var(--accent-glow);
+}
+
+.skill-category-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.skill-category-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.skill-count {
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.skill-badges-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-content: flex-start;
+}
+
+/* ── Modern Intuitive Tech Pill ── */
+.tech-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: color-mix(in srgb, var(--bg-surface) 85%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  line-height: 1.2;
+  cursor: default;
+  user-select: none;
+  transition:
+    background var(--transition),
+    border-color var(--transition),
+    color var(--transition),
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.tech-pill-icon {
+  font-size: 0.92rem;
+  color: var(--teal);
+  transition: transform 0.2s ease, color 0.2s ease;
+  line-height: 1;
+}
+
+.tech-pill-name {
+  white-space: nowrap;
+}
+
+/* Core Specialty Pills (accent highlight) */
+.tech-pill.core-pill {
+  background: color-mix(in srgb, var(--teal-dim) 60%, var(--bg-surface));
+  border-color: rgba(45, 212, 191, 0.32);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.tech-pill.core-pill .tech-pill-icon {
+  color: var(--accent);
+}
+
+.core-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 6px var(--accent);
+  flex-shrink: 0;
+}
+
+/* Hover effect */
+.tech-pill:hover {
+  background: linear-gradient(135deg, var(--accent-dim), var(--teal-dim));
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 138, 91, 0.16);
+}
+
+.tech-pill:hover .tech-pill-icon {
+  transform: scale(1.15);
+  color: var(--accent);
+}
+
+

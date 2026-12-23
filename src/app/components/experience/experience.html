@@ -29,9 +29,38 @@
               </div>
             </div>
 
-            <div class="experience-type">
-              {{ job.type }}
+            <div class="experience-sub-meta">
+              <span class="experience-type">
+                {{ job.type }}
+              </span>
+
+              @if (job.badge) {
+                <span class="experience-special-badge">
+                  <i class="fa-solid fa-shield"></i> {{ job.badge }}
+                </span>
+              }
+
+              @if (job.certificateUrl) {
+                <a
+                  [href]="job.certificateUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-view-cert"
+                  title="View Official Certificate"
+                >
+                  <i class="fa-solid fa-file-pdf"></i> View Certificate
+                </a>
+              }
             </div>
+
+            @if (job.keyAreas && job.keyAreas.length) {
+              <div class="experience-key-areas">
+                <span class="key-areas-label">Key Focus:</span>
+                @for (area of job.keyAreas; track area) {
+                  <span class="area-chip">{{ area }}</span>
+                }
+              </div>
+            }
 
             <ul class="experience-points">
               @for (point of job.points; track point) {

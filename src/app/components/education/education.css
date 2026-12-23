@@ -67,3 +67,14 @@
   position: relative;
   z-index: 1;
 }
+
+.education-score {
+  color: var(--gold);
+  font-size: 1.05rem;
+}
+
+.distinction-badge {
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+}

@@ -33,10 +33,12 @@
           <p>{{ project.role }}</p>
         </div>
 
+        @if(project.impact){
         <div class="detail-panel card-dark">
           <span>Impact</span>
           <p>{{ project.impact }}</p>
         </div>
+        }
       </div>
 
       <div class="detail-section card-dark">
@@ -69,7 +71,7 @@
       </div>
 
       <div class="detail-section card-dark">
-        <h2>Engineering Proof Points</h2>
+        <h2>Highlights</h2>
         <ul class="detail-list">
           @for(point of project.highlights; track point){
           <li>{{ point }}</li>
@@ -77,16 +79,8 @@
         </ul>
       </div>
 
-      <div class="detail-section card-dark">
-        <h2>Outcome</h2>
-        <ul class="detail-list">
-          @for(point of project.outcomes; track point){
-          <li>{{ point }}</li>
-          }
-        </ul>
-      </div>
-
       <div class="detail-actions">
+        @if(project.githubUrl){
         <a
           [href]="project.githubUrl"
           target="_blank"
@@ -94,6 +88,7 @@
           class="btn-accent">
           Open GitHub
         </a>
+        }
 
         @if(project.liveUrl){
         <a

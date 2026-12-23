@@ -48,14 +48,90 @@
     font-size:.9rem;
 }
 
+.experience-sub-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
 .experience-type{
     display:inline-block;
-    margin-bottom:20px;
-    padding:6px 12px;
+    padding:5px 12px;
     border-radius:20px;
     background:var(--accent-dim);
     color:var(--accent);
     font-size:.8rem;
+    font-weight: 500;
+}
+
+.experience-special-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(201, 168, 76, 0.16);
+    border: 1px solid rgba(201, 168, 76, 0.4);
+    color: #f6c85f;
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.btn-view-cert {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(45, 212, 191, 0.12);
+    border: 1px solid rgba(45, 212, 191, 0.35);
+    color: var(--teal);
+    font-size: .8rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all var(--transition);
+}
+
+.btn-view-cert:hover {
+    background: var(--teal);
+    color: #0a0f1e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45, 212, 191, 0.28);
+}
+
+.experience-key-areas {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    padding: 8px 12px;
+    background: rgba(16, 24, 39, 0.5);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.key-areas-label {
+    font-size: 0.75rem;
+    font-family: var(--font-mono);
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.area-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: rgba(255, 138, 91, 0.09);
+    border: 1px solid rgba(255, 138, 91, 0.2);
+    color: var(--text-primary);
+    font-size: 0.76rem;
+    font-family: var(--font-mono);
 }
 
 .experience-points{

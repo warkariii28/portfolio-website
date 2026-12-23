@@ -1,6 +1,5 @@
 <section id="publications" class="reveal">
   <div class="container">
-
     <span class="section-eyebrow">
       Research
     </span>
@@ -12,11 +11,8 @@
     <div class="section-divider"></div>
 
     @for(publication of publications; track publication.title){
-
     <div class="publication-card card-dark p-4">
-
       <div class="publication-header">
-
         <h4>
           {{ publication.title }}
         </h4>
@@ -24,7 +20,6 @@
         <span class="badge-pill badge-published">
           Published
         </span>
-
       </div>
 
       <h6 class="text-secondary">
@@ -39,15 +34,25 @@
         {{ publication.description }}
       </p>
 
-      <a
-        [routerLink]="['/publications', publication.id]"
-        class="btn-accent publication-detail-link">
-        Read Details
-      </a>
+      <div class="d-flex flex-wrap gap-3 mt-3">
+        <a
+          [routerLink]="['/publications', publication.id]"
+          class="btn-accent publication-detail-link">
+          Read Details
+        </a>
 
+        @if(publication.articleUrl){
+          <a
+            [href]="publication.articleUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+            View on Springer / Atlantis
+          </a>
+        }
+      </div>
     </div>
-
     }
-
   </div>
 </section>

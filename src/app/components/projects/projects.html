@@ -1,31 +1,24 @@
 <section id="projects" class="reveal">
-
   <div class="container">
-
     <span class="section-eyebrow">
       Portfolio
     </span>
 
     <h2 class="section-title">
-      Featured Projects
+      Projects
     </h2>
 
     <div class="section-divider"></div>
 
     <!-- Featured Project -->
-
     @if(featuredProject){
-
     <div class="featured-project card-dark">
-
       <div class="featured-label">
         Featured Project
       </div>
 
       <div class="d-flex justify-content-between align-items-start flex-wrap">
-
         <div>
-
           <h3 class="featured-title">
             {{ featuredProject.title }}
           </h3>
@@ -33,130 +26,77 @@
           <div class="project-year">
             {{ featuredProject.year }}
           </div>
-
         </div>
 
         @if(featuredProject.badge){
-
         <span [class]="getBadgeClass(featuredProject.badge)">
           {{ featuredProject.badge }}
         </span>
-
         }
-
       </div>
 
       <p class="featured-description">
         {{ featuredProject.description }}
       </p>
 
-      @if(featuredProject.problem){
-
-      <p class="project-meta">
-        <strong>Problem:</strong> {{ featuredProject.problem }}
-      </p>
-
-      }
-
-      @if(featuredProject.role){
-
-      <p class="project-meta">
-        <strong>Role:</strong> {{ featuredProject.role }}
-      </p>
-
-      }
-
-      @if(featuredProject.impact){
-
-      <p class="project-meta">
-        <strong>Impact:</strong> {{ featuredProject.impact }}
-      </p>
-
-      }
-
       <div class="featured-tech">
-
         @for(tech of featuredProject.techStack; track tech){
-
         <span class="tech-badge">
           {{ tech }}
         </span>
-
         }
-
       </div>
 
       <ul class="project-highlights">
-
         @for(point of featuredProject.highlights; track point){
-
         <li>
           {{ point }}
         </li>
-
         }
-
       </ul>
 
       <div class="featured-actions">
-
         <a
           [routerLink]="['/projects', featuredProject.id]"
           class="btn-accent">
-
           View Details
-
         </a>
 
+        @if(featuredProject.githubUrl){
         <a
           [href]="featuredProject.githubUrl"
           target="_blank"
           rel="noopener noreferrer"
           class="btn-outline">
-
           <i class="fab fa-github"></i>
           GitHub
-
         </a>
+        }
 
         @if(featuredProject.liveUrl){
-
         <a
           [href]="featuredProject.liveUrl"
           target="_blank"
           rel="noopener noreferrer"
           class="btn-accent">
-
           Live Demo
-
         </a>
-
         }
-
       </div>
-
     </div>
-
     }
 
     <!-- Other Projects -->
-
     <h3 class="other-projects-title">
       Other Projects
     </h3>
 
     <div class="row g-4">
-
       @for(project of otherProjects; track project.id){
-
       <div class="col-lg-6">
-
         <div class="card-dark project-card h-100">
-
           <div class="d-flex justify-content-between align-items-start">
-
             <div>
-
               <div class="project-title">
                 {{ project.title }}
               </div>
@@ -164,116 +104,66 @@
               <div class="project-year">
                 {{ project.year }}
               </div>
-
             </div>
 
             @if(project.badge){
-
             <span [class]="getBadgeClass(project.badge)">
               {{ project.badge }}
             </span>
-
             }
-
           </div>
 
           <p class="project-description">
             {{ project.description }}
           </p>
 
-          @if(project.problem){
-
-          <p class="project-meta">
-            <strong>Problem:</strong> {{ project.problem }}
-          </p>
-
-          }
-
-          @if(project.role){
-
-          <p class="project-meta">
-            <strong>Role:</strong> {{ project.role }}
-          </p>
-
-          }
-
-          @if(project.impact){
-
-          <p class="project-meta">
-            <strong>Impact:</strong> {{ project.impact }}
-          </p>
-
-          }
-
           <div>
-
             @for(tech of project.techStack; track tech){
-
             <span class="tech-badge">
               {{ tech }}
             </span>
-
             }
-
           </div>
 
           <ul class="project-highlights">
-
             @for(point of project.highlights; track point){
-
             <li>
               {{ point }}
             </li>
-
             }
-
           </ul>
 
           <div class="project-link">
-
             <a
               [routerLink]="['/projects', project.id]"
               class="btn-accent">
-
               View Details
-
             </a>
 
+            @if(project.githubUrl){
             <a
               [href]="project.githubUrl"
               target="_blank"
               rel="noopener noreferrer"
               class="btn-outline">
-
               <i class="fab fa-github"></i>
               GitHub
-
             </a>
+            }
 
             @if(project.liveUrl){
-
             <a
               [href]="project.liveUrl"
               target="_blank"
               rel="noopener noreferrer"
               class="btn-accent">
-
               Live Demo
-
             </a>
-
             }
-
           </div>
-
         </div>
-
       </div>
-
       }
-
     </div>
-
   </div>
-
 </section>

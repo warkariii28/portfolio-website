@@ -6,87 +6,136 @@
 
 export const HERO = {
   name: 'Atharv Warkari',
-  title: 'Angular/.NET Full-Stack Developer',
-  subtitle: 'Angular · ASP.NET Core · Flask · AI/ML',
+
+  title: '.NET Developer',
+
+  subtitle: 'C# • ASP.NET Core • EF Core • SQL • Angular',
+
   tagline:
-    'I build responsive web applications, secure APIs, and AI-powered systems backed by practical internship and research experience.',
-  cvPath: 'cv/Atharv_CV.pdf',
+    'I build business applications with ASP.NET Core, from database and access control to the screens people use every day. Most recently: a system covering HR, payroll, projects and finance.',
+
+  currently:
+    'Software Engineer Intern @ Aryaman Technologies',
+
+  cvPath: 'cv/Atharv_Warkari_DotNet_Developer.pdf',
+
   email: 'atharv.warkari7@gmail.com',
+
   phone: '+91 9764926737',
+
   location: 'Pune, Maharashtra, India',
+
   github: 'https://github.com/warkariii28',
-  linkedin: 'https://linkedin.com/in/atharv-warkari-a489171a5',
+
+  linkedin: 'https://www.linkedin.com/in/atharv-warkari/',
 };
 
 // ============================================================
 
 export const ABOUT = {
-  bio: `Computer Engineering graduate with hands-on experience in Angular frontend development, 
-Flask/Python backends, and SQL databases. Published a research paper on a Deepfake Detection 
-System using CNN + Vision Transformer (ViT) at ICLI 2025 (Atlantis Press, Springer Nature). 
-Currently working as a Software Development Intern, building production-grade Angular components 
-and REST API integrations. Expanding into C# and ASP.NET Core backend development.`,
+  bio: `I'm a Computer Engineering graduate from Pune and a .NET developer. At Aryaman Technologies I work on AryamanBMS, a business management system built with ASP.NET Core MVC, EF Core and MySQL, covering HR, attendance, payroll, projects and finance. Before that I built Angular interfaces at Cyberscript IT Solutions. I also co-authored a peer-reviewed paper on deepfake detection, published in the ICLI 2025 proceedings.`,
   focusAreas: [
-    { label: 'Frontend', value: 'Angular UI' },
-    { label: 'Backend', value: '.NET APIs' },
-    { label: 'Research', value: 'AI/ML Systems' },
+    { label: 'Backend', value: 'ASP.NET Core & C#' },
+    { label: 'Data', value: 'EF Core & SQL' },
+    { label: 'Frontend', value: 'Angular' },
   ],
   highlights: [
-    'Published researcher — ICLI 2025 (Springer Nature)',
-    '.NET Developer Intern — Aryaman Technologies',
+    'Software Engineer Intern — Aryaman Technologies',
+    'Digital Media & Strategic Communication Intern — Headquarters Southern Command, Indian Army',
+    'Co-author of a published paper — ICLI 2025 (Atlantis Press, Springer Nature)',
     'BE Computer Engineering — First Class with Distinction (CGPA 8.04)',
-    'SSB Conference Round qualifier × 3 (2024–2026)',
+    'SSB Conference Round qualifier × 4 (2024–2026)',
     'NCC B & C Certificate | A Grade',
   ],
 };
 
 // ============================================================
 
+export interface SkillItem {
+  name: string;
+  icon?: string;
+  isCore?: boolean;
+}
+
 export interface Skill {
   category: string;
-  icon: string; // Font Awesome class or Devicon class
-  items: string[];
+  icon: string;
+  badgeCount?: string;
+  items: SkillItem[];
 }
 
 export const SKILLS: Skill[] = [
   {
+    category: 'Languages',
+    icon: 'fa-solid fa-code',
+    items: [
+      { name: 'C#', icon: 'devicon-csharp-plain', isCore: true },
+      { name: 'SQL', icon: 'fa-solid fa-database', isCore: true },
+      { name: 'TypeScript', icon: 'devicon-typescript-plain', isCore: true },
+      { name: 'Python', icon: 'devicon-python-plain' },
+      { name: 'C++', icon: 'devicon-cplusplus-plain' },
+    ],
+  },
+  {
     category: 'Frontend',
     icon: 'fa-solid fa-layer-group',
-    items: ['Angular', 'HTML5', 'CSS3', 'Bootstrap 5'],
+    items: [
+      { name: 'Angular', icon: 'devicon-angularjs-plain', isCore: true },
+      { name: 'HTML5', icon: 'devicon-html5-plain' },
+      { name: 'CSS3', icon: 'devicon-css3-plain' },
+      { name: 'Bootstrap 5', icon: 'devicon-bootstrap-plain' },
+      { name: 'Angular SSR', icon: 'fa-solid fa-bolt', isCore: true },
+      { name: 'Angular Signals', icon: 'fa-solid fa-tower-broadcast', isCore: true },
+    ],
   },
   {
     category: 'Backend',
     icon: 'fa-solid fa-server',
-    items: ['Python', 'Flask', 'C#', 'ASP.NET Core Web API'],
+    items: [
+      { name: 'ASP.NET Core MVC', icon: 'devicon-dot-net-plain', isCore: true },
+      { name: 'ASP.NET Core Web API', icon: 'fa-solid fa-network-wired', isCore: true },
+      { name: 'Entity Framework Core', icon: 'fa-solid fa-diagram-project', isCore: true },
+      { name: 'LINQ', icon: 'fa-solid fa-filter' },
+      { name: 'Flask', icon: 'devicon-flask-original' },
+    ],
   },
   {
     category: 'Databases',
     icon: 'fa-solid fa-database',
-    items: ['PostgreSQL', 'MS SQL Server', 'SQLite', 'Firebase Firestore'],
-  },
-  {
-    category: 'Languages',
-    icon: 'fa-solid fa-code',
-    items: ['Python', 'C#', 'C++', 'TypeScript'],
-  },
-  {
-    category: 'Concepts',
-    icon: 'fa-solid fa-brain',
     items: [
-      'REST APIs',
-      'JWT Auth',
-      'Session Auth',
-      'bcrypt Hashing',
-      'ORM',
-      'CRUD',
-      'Grad-CAM',
-      'MediaPipe',
+      { name: 'MS SQL Server', icon: 'devicon-microsoftsqlserver-plain', isCore: true },
+      { name: 'MySQL', icon: 'devicon-mysql-plain' },
+      { name: 'PostgreSQL', icon: 'devicon-postgresql-plain' },
+      { name: 'MongoDB', icon: 'devicon-mongodb-plain' },
+      { name: 'Firebase Firestore', icon: 'devicon-firebase-plain' },
+    ],
+  },
+  {
+    category: 'Architecture & Security',
+    icon: 'fa-solid fa-shield-halved',
+    items: [
+      { name: 'Repository Pattern', icon: 'fa-solid fa-cubes', isCore: true },
+      { name: 'Layered Architecture', icon: 'fa-solid fa-bars-staggered', isCore: true },
+      { name: 'Dependency Injection', icon: 'fa-solid fa-plug', isCore: true },
+      { name: 'RESTful APIs', icon: 'fa-solid fa-arrow-right-arrow-left' },
+      { name: 'ASP.NET Core Identity', icon: 'fa-solid fa-user-shield', isCore: true },
+      { name: 'JWT Auth', icon: 'fa-solid fa-key' },
+      { name: 'Session Auth', icon: 'fa-solid fa-clock-rotate-left' },
+      { name: 'bcrypt Hashing', icon: 'fa-solid fa-lock' },
     ],
   },
   {
     category: 'Tools',
     icon: 'fa-solid fa-wrench',
-    items: ['Git', 'GitHub', 'Power BI', 'SQLAlchemy', 'Entity Framework Core'],
+    items: [
+      { name: 'Visual Studio', icon: 'devicon-visualstudio-plain', isCore: true },
+      { name: 'VS Code', icon: 'devicon-vscode-plain' },
+      { name: 'Git', icon: 'devicon-git-plain', isCore: true },
+      { name: 'GitHub', icon: 'devicon-github-original' },
+      { name: 'Postman', icon: 'fa-solid fa-paper-plane' },
+      { name: 'Swagger', icon: 'fa-solid fa-code-compare' },
+      { name: 'Power BI', icon: 'fa-solid fa-chart-column' },
+    ],
   },
 ];
 
@@ -106,7 +155,6 @@ export interface Project {
   context?: string;
   workflow?: string[];
   responsibilities?: string[];
-  outcomes?: string[];
   highlights: string[];
   badge?: string; // e.g. 'Published', 'Full-Stack', 'Research';
   featured: boolean;
@@ -115,169 +163,179 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: 1,
+    title: 'AryamanBMS — Business Management System',
+    year: '2026',
+    description:
+      'Business management system for HR, attendance, leave, payroll, projects and finance, built with ASP.NET Core MVC, EF Core and MySQL during my internship at Aryaman Technologies.',
+    techStack: [
+      'ASP.NET Core MVC',
+      'C#',
+      'Entity Framework Core',
+      'ASP.NET Core Identity',
+      'MySQL',
+      'SignalR',
+      'ClosedXML',
+      'QuestPDF',
+      'Bootstrap 5',
+      'jQuery',
+    ],
+    githubUrl: 'https://github.com/aryamanwarkari7-hub/AryamanBMS',
+    role: 'Software Engineer Intern. I built the application modules, from the database and business rules to the Razor views.',
+    problem:
+      'Employee records, attendance, leave, payroll and project work are often spread across separate spreadsheets. AryamanBMS brings them into one system, with access based on role.',
+    context:
+      'An internal web application for running day-to-day business operations. Each user sees only the modules their role allows.',
+    workflow: [
+      'Users sign in through ASP.NET Core Identity.',
+      'Their role decides which modules and actions they can use.',
+      'Controllers validate the request and pass it to the service and repository layers.',
+      'Entity Framework Core reads and writes the data in MySQL.',
+      'Results come back as pages, Excel files, PDFs or real-time notifications.',
+    ],
+    responsibilities: [
+      'Built the HR, attendance, leave, payroll, project and finance modules.',
+      'Set up authentication and role-based authorization.',
+      'Designed the data model and its Entity Framework Core mapping to MySQL.',
+      'Added Excel import/export, PDF generation and notifications.',
+    ],
+    highlights: [
+      'Four roles (Admin, HR, Master, Employee) with ASP.NET Core Identity',
+      '90+ relational tables behind a repository and service layer',
+      'Attendance and payroll rules for holidays, weekly offs, half-days and leave balances',
+      'Real-time notifications with SignalR',
+      'Excel import/export with ClosedXML and PDF generation with QuestPDF',
+    ],
+    badge: 'Enterprise',
+    featured: true,
+  },
+  {
+    id: 2,
     title: 'BrightPath — Learning Management System',
     year: '2026',
     description:
-      'Full-stack LMS built with ASP.NET Core Web API and Angular. Supports role-based access for students and admins, course management, enrollment, and secure authentication.',
-    techStack: ['Angular', 'ASP.NET Core', 'MS SQL Server', 'JWT', 'Bootstrap 5'],
+      'Full-stack learning management system built with ASP.NET Core Web API, Angular and SQL Server. Covers courses, students and enrollments, with separate access for users and admins.',
+    techStack: [
+      'ASP.NET Core Web API',
+      'C#',
+      'MS SQL Server',
+      'JWT',
+      'Angular',
+      'Bootstrap 5',
+    ],
     githubUrl: 'https://github.com/warkariii28/BrightPath',
-    role: 'Full-stack developer for Angular UI, API workflows, and SQL-backed modules.',
-    problem: 'Create a structured LMS with role-based access, enrollment flows, and maintainable backend layers.',
-    impact:
-      'Demonstrates enterprise-style API design, Angular route protection, and database-driven CRUD workflows.',
+    role: 'Full-stack developer: Angular interface, Web API and SQL Server database.',
+    problem:
+      'Manage courses, students and enrollments in one place, with admin actions kept separate from what regular users can do.',
     context:
-      'BrightPath is positioned as an enterprise-style learning management system that connects Angular screens with secured ASP.NET Core APIs and SQL Server persistence.',
+      'An Angular front end talks to a secured ASP.NET Core Web API, which stores its data in SQL Server through stored procedures.',
     workflow: [
-      'User signs in and receives a JWT based on role.',
-      'Angular guards protect student and admin workflows.',
-      'Course, student, and enrollment modules call API services.',
-      'Backend routes delegate work through service and repository layers.',
-      'SQL Server stored procedures handle core data operations.',
+      'The user signs in and receives a JWT that carries their role.',
+      'Angular guards protect the user and admin routes.',
+      'Course, student and enrollment pages call the API.',
+      'Controllers pass the work to services and repositories.',
+      'SQL Server stored procedures carry out the data operations.',
     ],
     responsibilities: [
-      'Structured reusable Angular views and data-driven API calls.',
-      'Designed role-aware workflows for student and admin users.',
-      'Mapped backend modules around controllers, services, repositories, and database procedures.',
-    ],
-    outcomes: [
-      'Shows readiness for Angular/.NET full-stack roles.',
-      'Demonstrates authentication, authorization, and CRUD implementation patterns.',
+      'Built the Angular pages, route guards and API services.',
+      'Built the API in controller, service and repository layers.',
+      'Wrote the SQL Server schema and stored procedures.',
     ],
     highlights: [
-      'JWT authentication with role-protected routes and Angular auth guards',
-      'CRUD modules for students, courses, and enrollments',
-      'SQL Server integration with Stored Procedures',
-      'Layered backend: controllers → services → repositories',
+      'JWT authentication with refresh tokens, role checks and Angular route guards',
+      'SQL Server access through stored procedures',
+      'Admin audit log for sensitive actions such as role changes',
+      'Controllers, services and repositories, with a backend test project',
     ],
     badge: 'Full-Stack',
     featured: false,
   },
   {
-    id: 2,
+    id: 3,
     title: 'TrueVision — Deepfake Detection System',
-    year: '2024–2025',
+    year: '2025',
     description:
-      'Web-based manipulated facial image detection system combining CNN + Vision Transformer with Grad-CAM explainability. Published at ICLI 2025 (Springer Nature).',
+      'Web app that classifies face images as real or fake using a fine-tuned Swin Transformer, with Grad-CAM heatmaps showing what influenced the result. Team project, published at ICLI 2025.',
     techStack: [
-      'Flask',
       'Python',
       'PyTorch',
-      'CNN',
+      'Swin Transformer',
       'ViT',
       'Grad-CAM',
       'MediaPipe',
+      'Flask',
       'PostgreSQL',
       'Bootstrap',
     ],
     githubUrl: 'https://github.com/warkariii28/TrueVision--Deepfake-Detection-System',
-    role: 'ML backend and full-stack developer',
-    problem: 'Detect manipulated facial images and make predictions explainable for users.',
-    impact:
-      'Published at ICLI 2025 and built as a web-based research prototype with explainability.',
+    role: 'ML backend and full-stack developer in a team project, and co-author of the paper.',
+    problem: 'Detect manipulated face images, and show users why the model reached its answer.',
+    impact: 'Published in the ICLI 2025 proceedings, and runner-up at IdeaQuest 2024.',
     context:
-      'TrueVision is the portfolio anchor: a research-backed AI system that detects manipulated facial images and presents explainable visual evidence.',
+      'A research project turned into a working web app: upload a face image, get a real or fake prediction and a heatmap that explains it.',
     workflow: [
-      'User uploads a facial image through the Flask web interface.',
-      'MediaPipe detects and prepares the face region for inference.',
-      'CNN and Vision Transformer components analyze manipulation artifacts.',
-      'Grad-CAM generates a heatmap that highlights influential image regions.',
-      'Prediction metadata and feedback can be logged through PostgreSQL.',
+      'The user uploads a face image through the Flask web interface.',
+      'MediaPipe finds the face, and rejects images without a clear one.',
+      'The fine-tuned Swin Transformer classifies the image as real or fake.',
+      'Grad-CAM produces a heatmap of the regions that influenced the result.',
+      'Results and feedback are stored in PostgreSQL.',
     ],
     responsibilities: [
-      'Built the Flask-backed inference flow and result presentation.',
-      'Integrated image preprocessing, model prediction, and explainability output.',
-      'Documented the system as part of a published research contribution.',
-    ],
-    outcomes: [
-      'Published through Atlantis Press / Springer Nature proceedings.',
-      'Combines AI/ML, backend integration, database usage, and user-facing explainability.',
+      'Built the Flask inference flow and result pages.',
+      'Connected image preprocessing, model prediction and heatmap output.',
+      'Co-wrote the published paper.',
     ],
     highlights: [
-      'CNN + ViT hybrid model for deepfake classification',
-      'Grad-CAM heatmap overlays for prediction interpretability',
-      'MediaPipe-based face detection and image preprocessing',
-      'PostgreSQL-backed result logging with feedback system',
+      'Swin Transformer reached 86.88% accuracy and 0.941 AUC-ROC on the test set',
+      'ViT and Swin fine-tuned in two stages on a 375,000-image dataset',
+      'Grad-CAM heatmaps explain each prediction',
+      'MediaPipe rejects images without a clear face',
     ],
     badge: 'Published Research',
-    featured: true,
-  },
-  {
-    id: 3,
-    title: 'Sanatana Yoga — Informational Website',
-    year: '2026',
-    description:
-      'Responsive Angular website for a yoga practice — structured navigation, reusable components, FAQ/testimonial sections, and Firebase newsletter integration.',
-    techStack: ['Angular', 'Bootstrap 5', 'CSS3', 'Firebase Firestore'],
-    githubUrl: 'https://github.com/warkariii28/sanatana-yoga',
-    liveUrl: 'https://sanatana-yoga.web.app/',
-    role: 'Frontend developer focused on responsive Angular sections and user-facing content flow.',
-    problem: 'Present a yoga practice online with clean navigation, credibility sections, and newsletter capture.',
-    impact:
-      'Shows reusable component design, responsive layout discipline, and Firebase-backed form integration.',
-    context:
-      'Sanatana Yoga is a polished informational website focused on clear navigation, responsive content sections, and simple audience conversion.',
-    workflow: [
-      'Visitors browse structured sections for practice information and FAQs.',
-      'Reusable Angular components keep content maintainable.',
-      'Newsletter data is captured through Firebase Firestore.',
-      'Responsive Bootstrap grids adapt content across desktop and mobile.',
-    ],
-    responsibilities: [
-      'Created the Angular component structure and responsive layouts.',
-      'Organized content sections for trust, clarity, and navigation.',
-      'Connected newsletter capture to Firebase Firestore.',
-    ],
-    outcomes: [
-      'Demonstrates frontend delivery for real-world informational sites.',
-      'Shows clean section architecture and responsive UI fundamentals.',
-    ],
-    highlights: [
-      'Component-based architecture with clean routing',
-      'FAQ and testimonial sections',
-      'Newsletter form connected to Firebase Firestore with validation',
-      'Fully responsive across devices',
-    ],
-    badge: 'Frontend',
     featured: false,
   },
   {
     id: 4,
-    title: 'Northstar-ID — Authentication System',
-    year: '2025',
+    title: 'Sanatana Yoga Studio — Studio & Member Management',
+    year: '2026',
     description:
-      'Flask-based backend authentication system focused on security fundamentals — password hashing, session management, and ORM-backed user storage.',
-    techStack: ['Flask', 'Python', 'bcrypt', 'SQLAlchemy', 'SQLite'],
-    githubUrl: 'https://github.com/warkariii28/Northstar-ID',
-    role: 'Backend developer focused on authentication fundamentals and secure user storage.',
-    problem: 'Build a focused authentication backend with hashed credentials, sessions, and protected routes.',
-    impact:
-      'Highlights security basics, ORM usage, validation, and practical Flask backend structure.',
+      'Website and member management app for a yoga studio, built with Angular 21 and Firebase. Guests can browse classes, members can book them, and admins manage the studio.',
+    techStack: [
+      'Angular 21',
+      'TypeScript',
+      'Firebase Auth',
+      'Cloud Firestore',
+      'Angular SSR',
+      'Bootstrap 5',
+    ],
+    // Add the GitHub link back once the repository is public.
+    githubUrl: '',
+    liveUrl: 'https://sanatana-yoga.web.app/',
+    role: 'Full-stack developer: Angular front end, Firebase authentication and Firestore data.',
+    problem:
+      'Give a yoga studio one place to present its classes, take member bookings and manage its schedule.',
     context:
-      'Northstar-ID is a focused backend project for demonstrating authentication foundations without unnecessary product complexity.',
+      'A server-rendered Angular app backed by Firebase, with different access for guests, members and admins.',
     workflow: [
-      'User credentials are validated server-side.',
-      'Passwords are hashed with bcrypt before storage.',
-      'Session state controls protected route access.',
-      'SQLAlchemy maps user records to SQLite persistence.',
+      'Visitors browse classes and studio information.',
+      'Users sign in with Firebase Auth and get guest, member or admin access.',
+      'Members book classes and see their schedule from Firestore.',
+      'Admins manage members, attendance and the timetable.',
     ],
     responsibilities: [
-      'Implemented secure password handling and session protection.',
-      'Structured user persistence through SQLAlchemy ORM.',
-      'Kept validation and route protection on the server side.',
-    ],
-    outcomes: [
-      'Shows practical backend security fundamentals.',
-      'Complements the larger full-stack and AI projects with a focused auth system.',
+      'Built the app with Angular standalone components and Signals.',
+      'Added sign-in, route guards and Firestore security rules.',
+      'Set up server-side rendering.',
+      'Built the booking flow and the admin dashboard.',
     ],
     highlights: [
-      'bcrypt password hashing for secure credential storage',
-      'Session-based authentication and route protection',
-      'SQLAlchemy ORM with SQLite',
-      'Server-side validation and input sanitisation',
+      'Separate access for guests, members and admins with Firebase Auth and route guards',
+      'Class booking for members and a dashboard for admins',
+      'Firestore security rules protect the data',
+      'Angular Signals, standalone components and server-side rendering',
     ],
-    badge: 'Backend',
+    badge: 'Full-Stack',
     featured: false,
-  }
+  },
 ];
 
 // ============================================================
@@ -288,31 +346,62 @@ export interface Experience {
   duration: string;
   type: string;
   points: string[];
+  certificateUrl?: string;
+  keyAreas?: string[];
+  badge?: string;
 }
 
 export const EXPERIENCE: Experience[] = [
   {
-    role: 'Software Developer Intern (.NET)',
+    role: 'Software Engineer Intern',
     company: 'Aryaman Technologies Pvt. Ltd.',
     duration: 'May 2026 – Present',
     type: 'Internship',
     points: [
-      'Working on ASP.NET Core Web API development and enterprise application workflows.',
-      'Building and consuming REST APIs using C# and .NET technologies.',
-      'Working with SQL Server databases and backend integration.',
-      'Contributing to production-oriented software development practices and code reviews.',
+      'Sole developer of AryamanBMS, a business management system for HR, attendance, leave, payroll, projects and finance, built with ASP.NET Core MVC, C# and MySQL.',
+      'Developed its modules across 90+ relational tables using Entity Framework Core and LINQ.',
+      'Set up ASP.NET Core Identity with four roles, and a repository and service layer using dependency injection.',
+      'Added search, filters, pagination, file uploads, Excel import/export, PDF generation and real-time notifications.',
+      'Built three .NET engineering design tools, for belt conveyors, bucket elevators and culverts (CulvertCAD), that replace manual calculations.',
     ],
   },
   {
-    role: 'Software Development Intern',
-    company: 'Cyberscript IT Solutions Pvt. Ltd.',
-    duration: 'Sept 2025 – May 2026',
-    type: 'Internship',
+    role: 'Digital Media & Strategic Communication Intern',
+    company: 'Headquarters Southern Command, Indian Army',
+    duration: '31 Aug 2026 – 10 Oct 2026 (6 Weeks)',
+    type: 'Defence Internship · Pune, India',
+    badge: 'Indian Army',
+    certificateUrl: 'certificates/Army_Internship_Certificate.pdf',
+    keyAreas: [
+      'Strategic Communication',
+      'Digital Media',
+      'OSINT',
+      'Software Engineering',
+      'Data Analysis',
+      'Technology & AI',
+    ],
     points: [
-      'Built reusable Angular components using service injection and component-based architecture.',
-      'Implemented responsive layouts with Bootstrap 5 grid; resolved cross-browser rendering issues.',
-      'Consumed REST APIs via Angular services to drive dynamic UI updates.',
-      'Debugged component lifecycle and data-binding errors across feature modules.',
+      'Worked on assignments in mass media, content creation, and technology and AI.',
+      'Supported open-source intelligence (OSINT) work by collecting, organising and analysing publicly available information.',
+      'Assisted with digital media production and looked at how newer technologies can support strategic communication.',
+    ],
+  },
+  {
+    role: 'Software Developer Trainee',
+    company: 'Cyberscript IT Solutions Pvt. Ltd.',
+    duration: '3 Nov 2025 – 25 May 2026',
+    type: 'Internship',
+    certificateUrl: 'certificates/Cyberscript_Completion_Letter.pdf',
+    keyAreas: [
+      'Angular',
+      'TypeScript',
+      'Firebase',
+      'Cloud Firestore',
+      'Bootstrap 5',
+    ],
+    points: [
+      'Learned Angular on the job and built Sanatana Yoga, a yoga studio website and booking app, with Angular 21, TypeScript, Firebase Authentication and Cloud Firestore.',
+      'Built 18 page components, with guest, member and admin access enforced by route guards and Firestore security rules.',
     ],
   },
   {
@@ -320,8 +409,18 @@ export const EXPERIENCE: Experience[] = [
     company: 'Cyber Secured India',
     duration: 'Dec 2023 – Feb 2024',
     type: 'Internship',
+    certificateUrl: 'certificates/CSI_Internship_Certificate.pdf',
+    keyAreas: [
+      'Cybersecurity',
+      'Digital Forensics',
+      'Threat Landscape',
+      'Vulnerability Assessment',
+      'Incident Response',
+    ],
     points: [
-      'Gained exposure to cybersecurity fundamentals and digital forensics investigation workflows.',
+      'Gained practical exposure to cybersecurity principles, threat landscapes, and information security best practices.',
+      'Studied digital forensics methodologies, evidence acquisition, and forensic investigation workflows.',
+      'Explored network security, vulnerability assessment, and incident response concepts through guided training.',
     ],
   },
 ];
@@ -353,17 +452,17 @@ export const PUBLICATIONS: Publication[] = [
     publisher: 'Atlantis Press (Springer Nature)',
     year: '2025',
     description:
-      'Research paper presenting a web-based deepfake detection system integrating CNN and Vision Transformer (ViT) models with Grad-CAM explainability for interpretable predictions.',
+      'Paper on detecting deepfake images with fine-tuned Vision Transformer (ViT) and Swin Transformer models, compared against CNN baselines, inside a web-based detection system.',
     problem:
       'Deepfake image detection needs both accurate classification and interpretable evidence that helps users trust the result.',
     approach: [
-      'Combined CNN and Vision Transformer concepts for visual feature learning.',
+      'Fine-tuned ViT and Swin Transformer in two stages on a 375,000-image dataset, and compared them with CNN models.',
       'Used MediaPipe for face-focused preprocessing before model inference.',
       'Presented Grad-CAM heatmaps so predictions include visual explanation.',
       'Connected the research prototype to a Flask web flow with PostgreSQL-backed logging.',
     ],
     outcome:
-      'Published through ICLI 2025 with Atlantis Press / Springer Nature, strengthening the portfolio with peer-reviewed applied AI work.',
+      'Swin Transformer performed best, with 86.88% accuracy and 0.941 AUC-ROC on the test set. Published in the ICLI 2025 proceedings by Atlantis Press (Springer Nature).',
     pdfUrl: 'https://www.atlantis-press.com/article/126015201.pdf',
     localPdfUrl: 'papers/truevision-paper.pdf',
     articleUrl: 'https://www.atlantis-press.com/proceedings/icli-25/126015201',
@@ -376,7 +475,6 @@ export const PUBLICATIONS: Publication[] = [
 export interface Education {
   degree: string;
   institution: string;
-  board: string;
   year: string;
   score: string;
   distinction?: string;
@@ -386,7 +484,6 @@ export const EDUCATION: Education[] = [
   {
     degree: 'BE Computer Engineering',
     institution: 'MMCOE — Savitribai Phule Pune University',
-    board: 'SPPU',
     year: '2025',
     score: 'CGPA: 8.04',
     distinction: 'First Class with Distinction',
@@ -394,30 +491,20 @@ export const EDUCATION: Education[] = [
   {
     degree: 'HSC (Class XII)',
     institution: 'Abasaheb Garware College',
-    board: 'Maharashtra Education Society',
     year: '2021',
     score: '88.67%',
+    distinction: 'First Class with Distinction',
   },
   {
     degree: 'SSC (Class X)',
     institution: 'Bal Shikshan Mandir EMS',
-    board: 'Maharashtra Education Society',
     year: '2019',
     score: '92.6%',
+    distinction: 'First Class with Distinction',
   },
 ];
 
 // ============================================================
-
-export const ACHIEVEMENTS: string[] = [
-  'Runner-Up — BE Project IdeaQuest 2024 (TrueVision Deepfake Detection System)',
-  'Reached Services Selection Board (SSB) Conference Round × 3 (2024–2026)',
-  'NCC B & C Certificate holder with A Grade',
-  'Selected for Indian Naval Academy Attachment Camp, Ezhimala, Kerala',
-  'District-level Elocution Competition Finalist — Speak for India',
-  'State Topper in Sanskrit — Maharashtra State Board (MSBSHSE)',
-  'Certified in Elementary and Intermediate Drawing Examinations',
-];
 
 export interface AchievementCard {
   icon: string;
@@ -432,21 +519,14 @@ export const ACHIEVEMENT_CARDS: AchievementCard[] = [
     icon: '◆',
     iconType: 'line',
     title: 'IdeaQuest Runner-Up',
-    description: 'Recognized for TrueVision as a strong BE project concept with applied AI relevance.',
+    description: 'Runner-up at IdeaQuest 2024 with the TrueVision deepfake detection project.',
     tag: 'Research',
-  },
-  {
-    icon: '★',
-    iconType: 'line',
-    title: 'SSB Conference Round x3',
-    description: 'Cleared multiple assessment stages across attempts, showing consistency and composure.',
-    tag: 'Leadership',
   },
   {
     icon: '⚑',
     iconType: 'line',
     title: 'NCC B & C Certificates',
-    description: 'Earned A Grade certification with discipline, service orientation, and team exposure.',
+    description: 'Both certificates earned with A Grade.',
     tag: 'Discipline',
   },
   {
@@ -460,22 +540,15 @@ export const ACHIEVEMENT_CARDS: AchievementCard[] = [
     icon: '◌',
     iconType: 'line',
     title: 'Speak for India Finalist',
-    description: 'Reached district-level elocution finals through structured communication and argumentation.',
+    description: 'District-level finalist in the Speak for India elocution competition.',
     tag: 'Communication',
   },
   {
     icon: 'सं',
     iconType: 'sanskrit',
-    title: 'State Topper in Sanskrit',
-    description: 'Academic excellence in Sanskrit at Maharashtra State Board level.',
+    title: 'Sanskrit, State Top Performer',
+    description: 'Among Maharashtra State Top Performers in Sanskrit, recognised by the Maharashtra State Board.',
     tag: 'Academic',
-  },
-  {
-    icon: '✎',
-    iconType: 'line',
-    title: 'Drawing Certification',
-    description: 'Completed Elementary and Intermediate Drawing Examinations, strengthening visual thinking.',
-    tag: 'Creative',
   },
 ];
 
@@ -512,7 +585,6 @@ export interface Interest {
   label: string;
   icon: string;
   description: string;
-  url: string;
 }
 
 export const INTERESTS: Interest[] = [
@@ -520,31 +592,26 @@ export const INTERESTS: Interest[] = [
     label: 'Geopolitics',
     icon: '◎',
     description: 'Following global power, policy, security, and international relations.',
-    url: 'https://www.google.com/search?q=geopolitics',
   },
   {
     label: 'Reading',
     icon: '▰',
     description: 'Building perspective through books, research, essays, and long-form analysis.',
-    url: 'https://www.google.com/search?q=benefits+of+reading',
   },
   {
     label: 'Yoga',
     icon: '☼',
     description: 'Practicing discipline, mobility, breath control, and mental steadiness.',
-    url: 'https://www.google.com/search?q=yoga+practice',
   },
   {
     label: 'Calisthenics',
     icon: '▣',
     description: 'Bodyweight strength training focused on control, consistency, and progression.',
-    url: 'https://www.google.com/search?q=calisthenics',
   },
   {
     label: 'Drawing',
     icon: '✦',
     description: 'Visual thinking, observation, patience, and creative expression.',
-    url: 'https://www.google.com/search?q=drawing+as+a+hobby',
   },
 ];
 
@@ -562,3 +629,4 @@ export const NAV_LINKS = [
   { label: 'Achievements', anchor: '#achievements' },
   { label: 'Contact', anchor: '#contact' },
 ];
+

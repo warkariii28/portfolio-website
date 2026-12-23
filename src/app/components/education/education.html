@@ -1,6 +1,5 @@
 <section id="education" class="reveal">
   <div class="container">
-
     <span class="section-eyebrow">
       Education
     </span>
@@ -12,12 +11,9 @@
     <div class="section-divider"></div>
 
     <div class="row g-4">
-
       @for(item of education; track item.degree){
-
       <div class="col-lg-4">
-
-        <div class="education-card card-dark p-4 h-100">
+        <div class="education-card card-dark p-4 h-100 position-relative">
           <div
             class="education-card-bg"
             [class.be-bg]="item.degree.includes('BE')"
@@ -25,14 +21,16 @@
             [class.ssc-bg]="item.degree.includes('SSC')">
           </div>
 
-          <div class="education-icon" aria-hidden="true">
-            @if(item.degree.includes('BE')){
-              BE
-            } @else if(item.degree.includes('HSC')){
-              HSC
-            } @else {
-              SSC
-            }
+          <div class="d-flex justify-content-between align-items-start mb-2">
+            <div class="education-icon" aria-hidden="true">
+              @if(item.degree.includes('BE')){
+                BE
+              } @else if(item.degree.includes('HSC')){
+                HSC
+              } @else {
+                SSC
+              }
+            </div>
           </div>
 
           <h5>
@@ -43,21 +41,25 @@
             {{ item.institution }}
           </p>
 
-          <p class="mb-2">
-            {{ item.score }}
-          </p>
+          <div class="d-flex align-items-center justify-content-between mb-2">
+            <span class="education-score fw-semibold">
+              {{ item.score }}
+            </span>
+            <small class="text-secondary">
+              {{ item.year }}
+            </small>
+          </div>
 
-          <small class="text-secondary">
-            {{ item.year }}
-          </small>
-
+          @if(item.distinction){
+            <div class="mt-2 pt-2 border-top border-secondary-subtle d-flex align-items-center">
+              <span class="badge-pill badge-frontend distinction-badge">
+                <i class="fa-solid fa-award me-1"></i> {{ item.distinction }}
+              </span>
+            </div>
+          }
         </div>
-
       </div>
-
       }
-
     </div>
-
   </div>
 </section>

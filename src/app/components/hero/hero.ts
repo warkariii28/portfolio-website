@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
-import { HERO } from '../../data/portfolio.data';
+import { EXPERIENCE, HERO, PROJECTS } from '../../data/portfolio.data';
 
 @Component({
   selector: 'app-hero',
-  imports: [],
   templateUrl: './hero.html',
-  styleUrl: './hero.css'
+  styleUrl: './hero.css',
 })
 export class Hero {
   hero = HERO;
+  projectCount = PROJECTS.length;
+  internshipCount = EXPERIENCE.length;
 }
