@@ -25,7 +25,7 @@ export const PROJECTS: Project[] = [
     title: 'AryamanBMS — Business Management System',
     year: '2026',
     description:
-      'Business management system for HR, attendance, leave, payroll, projects and finance, built with ASP.NET Core MVC, EF Core and MySQL during my internship at Aryaman Technologies.',
+      'Business management system for HR, attendance, leave, payroll, projects and finance, built with ASP.NET Core MVC, EF Core and MySQL during my internship at Aryaman Technologies. The code is private because it belongs to the company.',
     techStack: [
       'ASP.NET Core MVC',
       'C#',
@@ -38,7 +38,8 @@ export const PROJECTS: Project[] = [
       'Bootstrap 5',
       'jQuery',
     ],
-    githubUrl: 'https://github.com/aryamanwarkari7-hub/AryamanBMS',
+    // Private company repository, so there is no link.
+    githubUrl: '',
     role: 'Software Engineer Intern. I built the application modules, from the database and business rules to the Razor views.',
     problem:
       'Employee records, attendance, leave, payroll and project work are often spread across separate spreadsheets. AryamanBMS brings them into one system, with access based on role.',
