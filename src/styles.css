@@ -54,6 +54,10 @@
   --teal-dim: rgba(15, 118, 110, 0.08);
   --gold: #a16207;
   --gold-dim: rgba(161, 98, 7, 0.09);
+  --green: #15803d;
+  --orange: #c2410c;
+  --purple: #6d28d9;
+  --danger: #b91c1c;
 
   --text-primary: #0f172a;
   --text-secondary: #334155;
@@ -73,6 +77,7 @@
 }
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 40px;
   font-size: 16px;
 }
 body {
@@ -118,6 +123,29 @@ ul {
   list-style: none;
 }
 
+/* Bootstrap's grey is too dark to read on the dark cards. */
+.text-secondary {
+  color: var(--text-secondary) !important;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+/* Room between the fixed sidebar and the content */
+@media (min-width: 993px) {
+  .content-area section > .container,
+  .content-area footer > .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
 /* ── Section Base ── */
 section {
   padding: 64px 0;
@@ -153,7 +181,7 @@ section:nth-child(even) {
   height: 3px;
   background: linear-gradient(90deg, var(--accent), var(--gold), var(--teal));
   border-radius: 2px;
-  margin-bottom: 3rem;
+  margin-bottom: 2.25rem;
 }
 
 /* ── Cards ── */
@@ -180,8 +208,8 @@ section:nth-child(even) {
   pointer-events: none;
 }
 .card-dark:hover {
-  border-color: var(--accent);
-  transform: translateY(-6px);
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
   box-shadow: var(--shadow-hover);
 }
 .light-theme .card-dark {
@@ -298,6 +326,8 @@ section:nth-child(even) {
   padding: 3px 10px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .badge-published {
   background: rgba(167, 139, 250, 0.15);
@@ -464,17 +494,23 @@ body.light-theme::before{
   opacity:0.02;
 }
 
+/* Fade only: moving the section would make menu links stop at the wrong place. */
 .reveal {
   opacity: 0;
-  transform: translateY(30px);
-  transition:
-    opacity 0.8s ease,
-    transform 0.8s ease;
+  transition: opacity 0.6s ease;
 }
 
 .reveal.active {
   opacity: 1;
-  transform: translateY(0);
+}
+
+@media (max-width: 576px) {
+  section {
+    padding: 44px 0;
+  }
+  .section-divider {
+    margin-bottom: 1.5rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -489,6 +525,5 @@ body.light-theme::before{
 
   .reveal {
     opacity: 1;
-    transform: none;
   }
 }

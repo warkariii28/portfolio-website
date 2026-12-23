@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { ViewportScroller } from '@angular/common';
+import { Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Navbar } from './components/navbar/navbar';
 import { Sidebar } from './components/sidebar/sidebar';
@@ -9,4 +10,9 @@ import { Sidebar } from './components/sidebar/sidebar';
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
-export class App {}
+export class App {
+  constructor() {
+    // Menu links stop below the fixed navbar. Same value as scroll-padding-top in styles.css.
+    inject(ViewportScroller).setOffset([0, 40]);
+  }
+}

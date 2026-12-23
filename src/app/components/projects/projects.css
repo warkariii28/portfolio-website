@@ -3,6 +3,8 @@
     padding:35px;
     overflow:hidden;
     min-height:100%;
+    display:flex;
+    flex-direction:column;
 }
 
 .project-card::before{
@@ -21,7 +23,9 @@
 }
 
 .project-title{
-    font-size:1.6rem;
+    font-family:var(--font-display);
+    font-size:1.35rem;
+    line-height:1.3;
     font-weight:700;
     margin-bottom:.3rem;
     color:var(--text-primary);
@@ -39,6 +43,7 @@
 
 .project-highlights{
     margin:20px 0;
+    padding-left:0;
 }
 
 .project-highlights li{
@@ -60,7 +65,7 @@
 }
 
 .project-link{
-    margin-top:20px;
+    margin-top:auto;
     display:flex;
     flex-wrap:wrap;
     gap:12px;
@@ -118,8 +123,9 @@
 }
 
 .featured-title{
-    font-size:2rem;
-    margin-bottom:15px;
+    font-size:clamp(1.45rem, 3vw, 2rem);
+    line-height:1.25;
+    margin-bottom:8px;
     color:var(--text-primary);
 }
 
@@ -143,4 +149,54 @@
 .other-projects-title{
     margin-bottom:25px;
     font-weight:700;
+}
+
+/* Keep the badge clear of the title */
+.project-card > .d-flex,
+.featured-project > .d-flex{
+    gap:14px;
+}
+
+@media (min-width:992px){
+    .featured-project .project-highlights{
+        columns:2;
+        column-gap:36px;
+    }
+
+    .project-highlights li{
+        break-inside:avoid;
+    }
+
+    /* An odd last card fills the row instead of leaving a gap beside it. */
+    .col-lg-6:last-child:nth-child(odd){
+        width:100%;
+    }
+
+    .col-lg-6:last-child:nth-child(odd) .project-highlights{
+        columns:2;
+        column-gap:36px;
+    }
+}
+
+@media (max-width:576px){
+    .project-card,
+    .featured-project{
+        padding:24px 20px;
+    }
+
+    .featured-project{
+        margin-bottom:32px;
+    }
+
+    /* Badge above the title, so the title gets the full width */
+    .project-card > .d-flex,
+    .featured-project > .d-flex{
+        flex-direction:column-reverse;
+        gap:10px;
+    }
+
+    /* The full list is on each project's own page. */
+    .project-card .project-highlights li:nth-child(n+3){
+        display:none;
+    }
 }

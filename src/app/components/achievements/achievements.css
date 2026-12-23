@@ -80,17 +80,18 @@
 
 .certification-list {
   display: grid;
-  gap: 14px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
 }
 
 .certification-item {
   background: color-mix(in srgb, var(--bg-surface) 76%, transparent);
   border: 1px solid var(--border);
-  border-radius: 16px;
-  display: grid;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 12px;
-  padding: 16px;
+  padding: 12px 16px;
   transition: var(--transition);
 }
 
@@ -127,56 +128,36 @@
 }
 
 .interests-strip {
+  align-content: start;
   display: grid;
   gap: 18px;
   padding: 24px;
 }
 
 .interests-label {
-  color: var(--text-secondary);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
 }
 
 .interests-list {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
   gap: 12px;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .interest-card {
-  align-items: flex-start;
-  background:
-    radial-gradient(circle at 85% 18%, rgba(255,255,255,.34), transparent 24%),
-    linear-gradient(135deg, var(--teal-dim), var(--accent-dim)),
-    var(--bg-card-elevated);
-  border: 1px solid rgba(45, 212, 191, 0.3);
-  border-radius: 18px;
-  color: var(--teal);
-  display: grid;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  gap: 16px;
-  letter-spacing: 0.04em;
-  min-height: 120px;
-  overflow: hidden;
-  padding: 16px;
-  position: relative;
+  align-items: center;
+  background: color-mix(in srgb, var(--bg-surface) 76%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-primary);
+  display: inline-flex;
+  font-size: 0.9rem;
+  gap: 10px;
+  padding: 6px 16px 6px 6px;
   transition: var(--transition);
-}
-
-.interest-card::before {
-  color: color-mix(in srgb, var(--accent) 20%, transparent);
-  content: attr(data-tooltip);
-  font-family: var(--font-display);
-  font-size: 1.45rem;
-  font-weight: 800;
-  inset: auto -10px 8px 12px;
-  line-height: 1;
-  opacity: 0.16;
-  position: absolute;
 }
 
 .interest-card:hover {
@@ -190,19 +171,24 @@
   align-items: center;
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 50%;
+  color: var(--teal);
   display: inline-flex;
-  font-size: 1.25rem;
-  height: 42px;
+  font-size: 1rem;
+  height: 34px;
   justify-content: center;
-  width: 42px;
+  width: 34px;
 }
 
 @media (max-width: 992px) {
   .credentials-grid,
-  .achievement-card-grid,
-  .certification-list,
-  .interests-list {
+  .achievement-card-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 993px) {
+  .achievement-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }

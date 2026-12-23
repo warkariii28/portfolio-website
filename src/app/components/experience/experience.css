@@ -74,7 +74,7 @@
     border-radius: 20px;
     background: rgba(201, 168, 76, 0.16);
     border: 1px solid rgba(201, 168, 76, 0.4);
-    color: #f6c85f;
+    color: var(--gold);
     font-size: .8rem;
     font-weight: 600;
     letter-spacing: 0.02em;
@@ -109,7 +109,7 @@
     flex-wrap: wrap;
     margin-bottom: 16px;
     padding: 8px 12px;
-    background: rgba(16, 24, 39, 0.5);
+    background: color-mix(in srgb, var(--bg-surface) 70%, transparent);
     border-radius: 10px;
     border: 1px solid var(--border);
 }
@@ -135,13 +135,26 @@
 }
 
 .experience-points{
-    padding-left:20px;
+    padding-left:0;
     margin-bottom:0;
 }
 
 .experience-points li{
-    margin-bottom:12px;
+    margin-bottom:10px;
     color:var(--text-secondary);
+    padding-left:18px;
+    position:relative;
+}
+
+.experience-points li::before{
+    content:'';
+    position:absolute;
+    left:0;
+    top:.7em;
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:var(--gold);
 }
 
 .timeline{
@@ -165,8 +178,8 @@
 
 .timeline-item{
     position:relative;
-    padding-left:60px;
-    margin-bottom:40px;
+    padding-left:52px;
+    margin-bottom:28px;
 }
 
 .timeline-dot{
@@ -196,4 +209,43 @@
 
 .timeline-content:hover .timeline-dot{
     transform:scale(1.1);
+}
+
+@media (max-width:576px){
+    .timeline{
+        margin-top:0;
+    }
+
+    .timeline::before{
+        left:5px;
+    }
+
+    .timeline-item{
+        padding-left:24px;
+        margin-bottom:20px;
+    }
+
+    .timeline-dot{
+        left:-1px;
+        top:26px;
+        width:14px;
+        height:14px;
+    }
+
+    .timeline-content{
+        padding:20px 18px;
+    }
+
+    .role-title{
+        font-size:1.2rem;
+    }
+
+    .experience-header{
+        gap:6px;
+    }
+
+    /* The points below say the same thing. */
+    .experience-key-areas{
+        display:none;
+    }
 }
