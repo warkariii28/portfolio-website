@@ -16,7 +16,7 @@ npm test
 
 ## Where things are
 
-- `src/app/data/portfolio.data.ts`: all the site content
+- `src/app/data/`: all the site content, one file per section (`projects.data.ts`, `experience.data.ts`, ...)
 - `src/styles/tokens.css`: colours, fonts, corners, shadows and spacing for both themes; change a value here and the whole site follows
 - `src/styles/`: the other shared styles (buttons, cards, badges, sections); styles for one section sit next to its component
 - `src/app/components/`: the home page sections

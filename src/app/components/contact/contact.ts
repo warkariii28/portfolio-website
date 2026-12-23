@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { HERO } from '../../data/portfolio.data';
+import { HERO } from '../../data/profile.data';
 
 @Component({
   selector: 'app-contact',

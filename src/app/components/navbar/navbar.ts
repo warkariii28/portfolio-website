@@ -2,7 +2,8 @@ import { Component } from '@angular/core';
 import { HostListener } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ThemeService } from '../../services/theme';
-import { HERO, NAV_LINKS } from '../../data/portfolio.data';
+import { NAV_LINKS } from '../../data/navigation.data';
+import { HERO } from '../../data/profile.data';
 
 @Component({
   selector: 'app-navbar',

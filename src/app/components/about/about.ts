@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ABOUT } from '../../data/portfolio.data';
+import { ABOUT } from '../../data/profile.data';
 
 @Component({
   selector: 'app-about',

@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { EXPERIENCE } from '../../data/portfolio.data';
+import { EXPERIENCE } from '../../data/experience.data';
 
 @Component({
   selector: 'app-experience',

@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { PROJECTS } from '../../data/portfolio.data';
+import { PROJECTS } from '../../data/projects.data';
 import { SeoService } from '../../services/seo';
 
 @Component({

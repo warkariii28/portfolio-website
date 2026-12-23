@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { SKILLS } from '../../data/portfolio.data';
+import { SKILLS } from '../../data/skills.data';
 
 @Component({
   selector: 'app-skills',

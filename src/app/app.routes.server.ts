@@ -1,5 +1,6 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
-import { PROJECTS, PUBLICATIONS } from './data/portfolio.data';
+import { PROJECTS } from './data/projects.data';
+import { PUBLICATIONS } from './data/publications.data';
 
 export const serverRoutes: ServerRoute[] = [
   {

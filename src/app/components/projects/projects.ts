@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { PROJECTS } from '../../data/portfolio.data';
+import { PROJECTS } from '../../data/projects.data';
 
 @Component({
   selector: 'app-projects',

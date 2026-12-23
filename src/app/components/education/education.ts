@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { EDUCATION } from '../../data/portfolio.data';
+import { EDUCATION } from '../../data/education.data';
 
 @Component({
   selector: 'app-education',

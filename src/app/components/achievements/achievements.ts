@@ -1,9 +1,5 @@
 import { Component } from '@angular/core';
-import {
-  ACHIEVEMENT_CARDS,
-  CERTIFICATIONS,
-  INTERESTS,
-} from '../../data/portfolio.data';
+import { ACHIEVEMENT_CARDS, CERTIFICATIONS, INTERESTS } from '../../data/achievements.data';
 
 @Component({
   selector: 'app-achievements',

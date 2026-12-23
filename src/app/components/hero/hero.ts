@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
-import { EXPERIENCE, HERO, PROJECTS } from '../../data/portfolio.data';
+import { EXPERIENCE } from '../../data/experience.data';
+import { HERO } from '../../data/profile.data';
+import { PROJECTS } from '../../data/projects.data';
 
 @Component({
   selector: 'app-hero',

@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { PUBLICATIONS } from '../../data/portfolio.data';
+import { PUBLICATIONS } from '../../data/publications.data';
 import { SeoService } from '../../services/seo';
 
 @Component({
